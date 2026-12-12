@@ -4,116 +4,113 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pourquoi Impia · IMPIA</title>
+<meta name="theme-color" content="#08080A"/>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+<script>try{if(localStorage.getItem('impia-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <link rel="stylesheet" href="/css/fonts.css"/>
+<link rel="stylesheet" href="/css/site.css"/>
 <style>
-:root{--bg:#F7F6F9;--paper:#fff;--ink:#141320;--ink-2:#5A5870;--muted:#8C8A9E;--line:rgba(20,19,32,.08);--line-2:rgba(20,19,32,.14);--violet:#6B4EFF;--violet-ink:#5238E0;--violet-soft:#EEEAFF;--green:#1E9D63;--green-soft:#E3F6EC;
-  --sky-a:#B9A6FF;--sky-b:#F4B4C9;--sky-c:#FFD5B5;--sky-d:#CFE3FF;--sky-glow:#fff;--on-ink:#fff;--ink-hover:#2A2840;
-  --display:'Fraunces',Georgia,serif;--body:'Figtree',-apple-system,'Segoe UI',sans-serif;--mono:'Geist Mono',Consolas,monospace;color-scheme:light}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0F0E16;--paper:#17161F;--ink:#F2F0F7;--ink-2:#B3B0C2;--muted:#817E92;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--violet:#8B74FF;--violet-ink:#B4A4FF;--violet-soft:rgba(139,116,255,.16);--green:#3FD38F;--green-soft:rgba(63,211,143,.14);--sky-a:#3B2C78;--sky-b:#6E3D73;--sky-c:#8C4D5C;--sky-d:#1B1A3A;--sky-glow:#2A2650;--on-ink:#141320;--ink-hover:#DCD9E6;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0F0E16;--paper:#17161F;--ink:#F2F0F7;--ink-2:#B3B0C2;--muted:#817E92;--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--violet:#8B74FF;--violet-ink:#B4A4FF;--violet-soft:rgba(139,116,255,.16);--green:#3FD38F;--green-soft:rgba(63,211,143,.14);--sky-a:#3B2C78;--sky-b:#6E3D73;--sky-c:#8C4D5C;--sky-d:#1B1A3A;--sky-glow:#2A2650;--on-ink:#141320;--ink-hover:#DCD9E6;color-scheme:dark}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;padding:env(safe-area-inset-top,0px) 20px env(safe-area-inset-bottom,0px);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:720px;margin-inline:auto}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px;max-width:1080px;margin-inline:auto}
-.logo{display:inline-flex;align-items:center;color:var(--ink)}.logo svg{height:30px;width:64.7px;display:block}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:500;background:var(--ink);color:var(--on-ink)}
-.btn{transition:transform 160ms cubic-bezier(.23,1,.32,1),background 200ms ease}
-.btn:hover{background:var(--ink-hover)}
-.btn:active{transform:scale(.97)}
-.hero{position:relative;margin-inline:-20px;padding:72px 20px 56px;overflow:hidden;text-align:center}
-.sky{position:absolute;inset:0;z-index:-1;background:radial-gradient(900px 500px at 50% -10%,var(--sky-glow) 0%,transparent 60%),linear-gradient(180deg,var(--sky-d) 0%,var(--sky-a) 45%,var(--sky-b) 100%);mask-image:linear-gradient(180deg,#000 60%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 100%)}
-.sky::after{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.9) 1px,transparent 1.6px),radial-gradient(circle,rgba(255,255,255,.7) 1px,transparent 1.6px);background-size:140px 140px,90px 90px;background-position:20px 30px,60px 80px;opacity:.7}
-.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--violet-ink);font-weight:500}
-h1{font-family:var(--display);font-weight:400;font-variation-settings:'opsz' 144,'SOFT' 30;font-size:clamp(42px,6.5vw,68px);line-height:1.02;letter-spacing:-.015em;margin:14px auto 16px;max-width:16ch;text-wrap:balance}
-h1 em,h2 em{font-style:italic;color:var(--violet-ink)}
-.lead{color:var(--ink-2);font-size:19px;max-width:56ch;margin-inline:auto}
-section{padding-block:56px;border-top:1px solid var(--line-2)}
-section:first-of-type{border-top:0}
-h2{font-family:var(--display);font-weight:400;font-variation-settings:'opsz' 144,'SOFT' 30;font-size:34px;letter-spacing:-.01em;line-height:1.1;margin-bottom:18px;text-wrap:balance}
-p{color:var(--ink-2);margin-bottom:14px;max-width:62ch}
-p strong{color:var(--ink);font-weight:500}
-.principles{list-style:none;display:grid;gap:12px;margin-top:8px}
-.principles li{display:grid;grid-template-columns:32px 1fr;gap:14px;padding:16px 18px;background:var(--paper);border:1px solid var(--line-2);border-radius:14px}
-.principles b{font-family:var(--display);font-size:24px;color:var(--violet-ink);font-weight:400;line-height:1}
-.principles span{color:var(--ink-2);font-size:15.5px}
+.narrow{max-width:760px;margin-inline:auto;padding-inline:20px}
+.hero{padding-block:96px 80px}
+.hero h1{font-size:clamp(36px,6vw,64px);max-width:16ch}
+.prose section{padding-block:64px;border-top:1px solid var(--line)}
+.prose section:first-child{border-top:0}
+.prose h2{font-size:clamp(26px,3.4vw,34px);margin:14px 0 20px}
+.prose p{color:var(--ink-2);margin-bottom:14px;max-width:64ch}
+.prose p strong{color:var(--ink);font-weight:500}
+.principles{list-style:none;display:grid;gap:10px;margin-top:8px}
+.principles li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;padding:18px;border-radius:12px}
+.principles b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--violet-ink);font-weight:500;line-height:1.9}
+.principles span{color:var(--ink-2);font-size:15px}
 .principles span strong{display:block;color:var(--ink);font-weight:500;margin-bottom:2px}
-.timeline{display:grid;gap:0;margin-top:8px;border-left:2px solid var(--line-2);padding-left:22px}
-.tl{position:relative;padding:0 0 22px}
-.tl::before{content:'';position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--line-2)}
-.tl.done::before{background:var(--green);border-color:var(--green)}
-.tl.now::before{background:var(--violet);border-color:var(--violet)}
-.tl small{font-family:var(--mono);font-size:12.5px;color:var(--muted);display:block;margin-bottom:2px}
+.timeline{display:grid;margin-top:8px;border-left:1px solid var(--line-2);padding-left:24px}
+.tl{position:relative;padding:0 0 24px}
+.tl::before{content:'';position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:2px;background:var(--bg);border:1px solid var(--line-3)}
+.tl.done::before{background:var(--ink-2);border-color:var(--ink-2)}
+.tl.now::before{background:var(--violet);border-color:var(--violet);box-shadow:0 0 10px var(--violet)}
+.tl small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
 .tl span{color:var(--ink);font-size:15.5px}
 .tl span i{font-style:normal;color:var(--ink-2)}
-.who{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;padding:20px;background:var(--paper);border:1px solid var(--line-2);border-radius:16px}
-.who .av{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--violet),#C7B8FF);display:grid;place-items:center;color:#fff;font-family:var(--display);font-size:26px}
-.who p{margin:0;font-size:15.5px}
-.cta{text-align:center;padding-block:56px 72px}
-.cta .btn{height:48px;padding:0 24px;font-size:16px}
-footer{padding-block:28px;font-size:13px;color:var(--muted);text-align:center;border-top:1px solid var(--line-2)}
-footer a{color:var(--ink-2);margin:0 8px}
-:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;padding:22px;border-radius:14px}
+.who .av{width:52px;height:52px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg-2);display:grid;place-items:center;color:var(--ink);font-size:22px;font-weight:600;position:relative}
+.who .av::after{content:'';position:absolute;top:7px;right:7px;width:6px;height:6px;border-radius:1.5px;background:var(--violet)}
+.who p{margin:0 0 10px;font-size:15px}
+.who p:last-child{margin-bottom:0}
+.end{text-align:center;padding-block:72px 96px;border-top:1px solid var(--line)}
+.end h2{margin:0 auto 26px;max-width:18ch}
+.card.principles li,.principles li{background:var(--card),var(--paper);border:1px solid var(--line-2);box-shadow:var(--card-hi)}
+.who{background:var(--card),var(--paper);border:1px solid var(--line-2);box-shadow:var(--card-hi)}
+.mini{border-top:1px solid var(--line);padding:28px 20px calc(28px + env(safe-area-inset-bottom,0px));font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px 20px;text-align:center}
+.mini a{color:var(--ink-2)}.mini a:hover{color:var(--ink)}
+@media(max-width:480px){.who{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="impia-wm" viewBox="0 0 4653 2157"><g transform="translate(82.2,1568.5)"><g fill="currentColor"><path d="M355.25 -853.25V-119.5Q355.25 -95.5 362.875 -84.0Q370.5 -72.5 385.75 -67.75L429.0 -58.5Q441.25 -53.25 447.25 -46.375Q453.25 -39.5 453.25 -28.0Q453.25 -14.75 444.75 -7.375Q436.25 0.0 421 0H74.75Q60.75 0.0 52.0 -7.375Q43.25 -14.75 43.25 -28.0Q43.25 -39.0 49.25 -45.75Q55.25 -52.5 67 -58L112.25 -67.75Q127.5 -72.5 135.25 -84.0Q143.0 -95.5 143 -119V-714.5Q143.0 -732.25 137.375 -740.625Q131.75 -749.0 119.25 -751.5L60 -753Q48.75 -756.75 43.25 -763.375Q37.75 -770.0 37.75 -779.5Q37.75 -790.5 45.0 -798.125Q52.25 -805.75 68.0 -811.75L268.25 -873.75Q288.5 -881.0 301.25 -884.75Q314.0 -888.5 323.5 -888.5Q339.0 -888.5 347.125 -878.75Q355.25 -869.0 355.25 -853.25Z"/><path d="M828.75 -852.5V-118.5Q828.75 -94.25 835.75 -81.875Q842.75 -69.5 859.25 -64.25L905 -55Q924.5 -46.25 924.5 -27.75Q924.5 0.0 894.5 0.0H548.75Q533.75 0.0 525.375 -7.5Q517 -15 517.0 -27.75Q517.0 -38.25 522.875 -45.5Q528.75 -52.75 539.75 -58.0L586.0 -67.25Q602.75 -72.0 609.625 -83.125Q616.5 -94.25 616.5 -117.0V-715.0Q616.5 -733.5 611.25 -741.875Q606.0 -750.25 593 -753L532.5 -754.5Q521.25 -758.5 516.0 -765.0Q510.75 -771.5 510.75 -780.75Q510.75 -791.5 517.625 -799.25Q524.5 -807.0 541.5 -813.0L742.0 -875.25Q763.5 -883.25 775.25 -885.75Q787.0 -888.25 797.0 -888.25Q812.75 -888.25 820.75 -878.25Q828.75 -868.25 828.75 -852.5ZM807.5 -646.75 779.0 -678.75 816 -715Q915.25 -812.75 997.75 -852.875Q1080.25 -893.0 1155.25 -893.0Q1258.75 -893.0 1323.25 -826.375Q1387.75 -759.75 1387.75 -629.5V-119.0Q1387.75 -93.25 1395.25 -80.875Q1402.75 -68.5 1420.25 -63.25L1458.5 -55.0Q1478.0 -45.75 1478.0 -27.75Q1478 0 1447 0H1109.25Q1079.75 0.0 1079.75 -27.75Q1079.75 -46.25 1099.75 -55.0L1143.5 -63.75Q1163.5 -69.75 1170.25 -83.875Q1177 -98 1177.0 -124.5V-590.75Q1177.0 -677.25 1136.125 -721.875Q1095.25 -766.5 1029.25 -766.5Q983.25 -766.5 936.5 -745.625Q889.75 -724.75 840.25 -677.75ZM1363.0 -651.75 1334.75 -683.5 1370.5 -721.25Q1457.5 -813.0 1529.375 -853.0Q1601.25 -893.0 1674.25 -893.0Q1773.75 -893.0 1829.875 -830.0Q1886 -767 1902.0 -643.25L1970.75 -120.0Q1974.0 -94.5 1980.875 -82.375Q1987.75 -70.25 2004.75 -65.25L2042.0 -57.5Q2052.5 -52.25 2058.25 -45.375Q2064.0 -38.5 2064.0 -27.75Q2064.0 -14.75 2055.75 -7.375Q2047.5 0.0 2032.25 0.0H1687.25Q1657.75 0.0 1657.75 -27.75Q1657.75 -45.5 1678 -55L1721.75 -63.75Q1741.75 -69.5 1750.125 -83.5Q1758.5 -97.5 1755.25 -123.0L1694.0 -590.5Q1682.0 -677.5 1648.375 -722.0Q1614.75 -766.5 1551.75 -766.5Q1514.75 -766.5 1477.0 -746.875Q1439.25 -727.25 1394.5 -684.25Z"/><path d="M2394.75 -856.75V-735.0L2399.0 -719.5V349.5Q2399.0 373.75 2405.875 385.25Q2412.75 396.75 2429.5 401.25L2488.5 410.25Q2500.0 415.25 2505.625 422.5Q2511.25 429.75 2511.25 440.75Q2511.25 453.5 2503.0 461.0Q2494.75 468.5 2479.5 468.5H2123.5Q2109.0 468.5 2100.625 461.125Q2092.25 453.75 2092.25 440.75Q2092.25 430.0 2098.375 422.625Q2104.5 415.25 2116.5 409.75L2156.25 401.25Q2173.0 396.5 2179.875 385.125Q2186.75 373.75 2186.75 350.0V-719.75Q2186.75 -738.0 2181.375 -746.0Q2176 -754 2163.0 -756.75L2103.75 -758.25Q2091.75 -762.25 2086.625 -768.75Q2081.5 -775.25 2081.5 -784.75Q2081.5 -795.75 2088.375 -803.125Q2095.25 -810.5 2111.75 -816.75L2305.5 -877.5Q2328 -886 2340.375 -889.0Q2352.75 -892.0 2362.5 -892.0Q2378.25 -892.0 2386.5 -882.25Q2394.75 -872.5 2394.75 -856.75ZM2366.5 -650.0 2343.25 -687.75Q2411.25 -787.25 2494.75 -840.375Q2578.25 -893.5 2681.5 -893.5Q2786.0 -893.5 2866.5 -840.375Q2947.0 -787.25 2992.75 -689.75Q3038.5 -592.25 3038.5 -458.25Q3038.5 -306.25 2984.5 -198.625Q2930.5 -91.0 2838.125 -34.5Q2745.75 22.0 2630.25 22.0Q2527.75 22.0 2454.25 -23.5Q2380.75 -69.0 2333.75 -156.25L2370.25 -203.75Q2407.75 -129.5 2462.375 -92.75Q2517 -56 2582.75 -56.0Q2650.25 -56.0 2704.0 -95.75Q2757.75 -135.5 2789.0 -218.875Q2820.25 -302.25 2820.25 -432.25Q2820.25 -558.5 2790.875 -640.25Q2761.5 -722.0 2710.75 -762.375Q2660.0 -802.75 2595.0 -802.75Q2533.0 -802.75 2474.5 -764.625Q2416.0 -726.5 2366.5 -650.0Z"/><path d="M3442.25 -853.0V-119.0Q3442.25 -95.0 3449.25 -83.625Q3456.25 -72.25 3472.75 -67.25L3518.0 -58.25Q3529.5 -53.5 3535.125 -46.125Q3540.75 -38.75 3540.75 -27.75Q3540.75 -14.75 3532.5 -7.375Q3524.25 0.0 3509 0H3161.75Q3147 0 3138.75 -7.375Q3130.5 -14.75 3130.5 -27.75Q3130.5 -38.25 3136.0 -45.5Q3141.5 -52.75 3152.75 -57.75L3199.5 -67.25Q3216.25 -72.25 3223.125 -83.625Q3230 -95 3230.0 -118.5V-716Q3230.0 -734.25 3224.625 -742.25Q3219.25 -750.25 3206.25 -753.0L3147.0 -754.5Q3135.0 -758.5 3129.875 -765.0Q3124.75 -771.5 3124.75 -781.0Q3124.75 -792.0 3131.625 -799.5Q3138.5 -807.0 3155 -813L3355.25 -875.0Q3377.5 -883.0 3389.0 -885.625Q3400.5 -888.25 3410.5 -888.25Q3426.0 -888.25 3434.125 -878.5Q3442.25 -868.75 3442.25 -853.0ZM3327.5 -1035.25Q3266.5 -1035.25 3229.25 -1073.0Q3192.0 -1110.75 3192.0 -1168.75Q3192.0 -1227.25 3229.5 -1265.0Q3267.0 -1302.75 3327.5 -1302.75Q3388.75 -1302.75 3426.5 -1265.0Q3464.25 -1227.25 3464.25 -1169.0Q3464.25 -1110.75 3426.375 -1073.0Q3388.5 -1035.25 3327.5 -1035.25Z"/><path d="M4134.5 -107.75V-124.75L4121.0 -123.5V-684.75Q4121.0 -760.5 4086.875 -800.875Q4052.75 -841.25 3990.25 -841.25Q3927.0 -841.25 3894.5 -812.0Q3862.0 -782.75 3862 -743V-683.5Q3862.0 -633.25 3831.625 -603.75Q3801.25 -574.25 3749.0 -574.25Q3704.5 -574.25 3680.625 -598.875Q3656.75 -623.5 3656.75 -668.0Q3656.75 -724.75 3698.375 -776.375Q3740 -828 3821.75 -860.75Q3903.5 -893.5 4023.0 -893.5Q4177.75 -893.5 4255.75 -825.75Q4333.75 -758.0 4333.75 -636.0V-143.5Q4333.75 -113.5 4344.875 -98.0Q4356.0 -82.5 4377.0 -82.5Q4392.5 -82.5 4403.875 -90.375Q4415.25 -98.25 4420.0 -114.75Q4422.5 -119.0 4425.875 -121.5Q4429.25 -124.0 4433.75 -124.0Q4442 -124 4446.375 -117.375Q4450.75 -110.75 4450.75 -100.0Q4450.75 -74.75 4433.0 -47.25Q4415.25 -19.75 4379.375 -0.5Q4343.5 18.75 4289.0 18.75Q4215.0 18.75 4174.75 -16.125Q4134.5 -51.0 4134.5 -107.75ZM3614.0 -196.25Q3614.0 -310.25 3707.625 -378.375Q3801.25 -446.5 3979.25 -446.5Q4035.75 -446.5 4081.0 -436.375Q4126.25 -426.25 4161.5 -410.25L4148.0 -366.75Q4113.5 -382.25 4077.125 -391.0Q4040.75 -399.75 3996.75 -399.75Q3916.75 -399.75 3872.125 -355.25Q3827.5 -310.75 3827.5 -231.75Q3827.5 -155.5 3867.75 -115.25Q3908 -75 3972.25 -75.0Q4023.25 -75.0 4069.625 -98.5Q4116 -122 4147.25 -164.0L4163.0 -124.75Q4118.0 -56.25 4039.125 -18.625Q3960.25 19.0 3867.5 19.0Q3752 19 3683.0 -40.5Q3614 -100 3614.0 -196.25Z"/></g><rect x="55.5" y="-1448.5" width="380.0" height="380.0" rx="83.6" fill="var(--violet)"/></g></symbol></svg>
-<nav class="nav"><a href="/" class="logo"><svg class="wm" role="img" aria-label="impia"><use href="#impia-wm"/></svg></a><a href="/beta.html" class="btn">Rejoindre la bêta</a></nav>
 
-<header class="hero"><div class="sky" aria-hidden="true"></div>
-  <span class="eyebrow">Pourquoi Impia</span>
+<nav class="nav"><div class="wrap"><a href="/" class="logo"><svg class="wm" role="img" aria-label="impia"><use href="#impia-wm"/></svg></a><a href="/beta.html" class="btn btn-primary btn-sm">Rejoindre la bêta</a></div></nav>
+
+<header class="hero"><div class="grid-bg" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+  <span class="tag"><b>Pourquoi Impia</b> · en développement</span>
   <h1>Personne ne vérifie <em>votre</em> déclaration.</h1>
-  <p class="lead">Chaque printemps, des micro-entrepreneurs recopient un chiffre dans une case sans savoir s'il est juste. Impia existe pour que ce chiffre soit vérifié, à partir de vos vrais documents.</p>
+  <p class="lead">Chaque printemps, des micro-entrepreneurs recopient un chiffre dans une case sans savoir s'il est juste. Impia est en construction pour que ce chiffre soit vérifié, à partir de vos vrais documents.</p>
+  </div>
 </header>
 
-<main class="wrap">
+<main class="narrow prose">
   <section>
+    <span class="label">Le problème</span>
     <h2>Le problème, tel qu'on l'a vu.</h2>
     <p>Pour un micro-entrepreneur, la déclaration de revenus tient en une ou deux cases. Ça devrait être simple. Ça l'est, tant que rien ne sort du cadre : une activité, pas de TVA, des clients qui paient dans l'année, un relevé bancaire sans virement personnel.</p>
     <p>Dès que ça déborde, les erreurs sont classiques et coûteuses : le versement libératoire déclaré dans les cases du régime classique (l'impôt est calculé deux fois), le chiffre d'affaires facturé au lieu d'encaissé, des montants TTC au lieu de HT, des ventes et des prestations mélangées, un total qui ne correspond plus aux déclarations URSSAF.</p>
-    <p>Les logiciels de comptabilité vérifient, à condition de migrer sa facturation ou sa banque chez eux, pour 150 à 400 € par an. L'expert-comptable vérifie, pour bien plus. Et pour tous les autres, <strong>personne ne regarde les documents</strong>. C'est ce vide qu'Impia vient remplir : vos factures, relevés et documents URSSAF tels qu'ils sont, et une vérification case par case, avec la source de chaque montant.</p>
+    <p>Les logiciels de comptabilité vérifient, à condition de migrer sa facturation ou sa banque chez eux, pour 150 à 400 € par an. L'expert-comptable vérifie, pour bien plus. Et pour tous les autres, <strong>personne ne regarde les documents</strong>. C'est ce vide qu'Impia veut remplir : vos factures, relevés et documents URSSAF tels qu'ils sont, et une vérification case par case, avec la source de chaque montant.</p>
   </section>
 
   <section>
+    <span class="label">Principes</span>
     <h2>Cinq principes, <em>non négociables.</em></h2>
     <ul class="principles">
-      <li><b>1</b><span><strong>Vos documents, pas une saisie.</strong>Impia lit ce qui existe déjà : factures, avoirs, relevés, récapitulatifs URSSAF. Vous n'avez rien à retaper.</span></li>
-      <li><b>2</b><span><strong>Chaque montant montre sa source.</strong>Une case renvoie toujours aux documents et aux dates d'encaissement qui la composent. Pas de chiffre sorti d'une boîte noire.</span></li>
-      <li><b>3</b><span><strong>On signale, vous décidez.</strong>Impia ne constitue pas un conseil fiscal et ne déclare rien à votre place. Vous vérifiez, puis vous déclarez vous-même sur impots.gouv.fr.</span></li>
-      <li><b>4</b><span><strong>Vos données ne sont pas un produit.</strong>Objectif pour le lancement : traitement en Europe, suppression des PDF après analyse, aucune revente. La politique de confidentialité le dira noir sur blanc avant la bêta.</span></li>
-      <li><b>5</b><span><strong>On ne promet que ce qui existe.</strong>Impia est en développement. Cette page dit où on en est, pas où on aimerait être.</span></li>
+      <li><b>01</b><span><strong>Vos documents, pas une saisie.</strong>Impia lit ce qui existe déjà : factures, avoirs, relevés, récapitulatifs URSSAF. Vous n'avez rien à retaper.</span></li>
+      <li><b>02</b><span><strong>Chaque montant montre sa source.</strong>Une case renvoie toujours aux documents et aux dates d'encaissement qui la composent. Pas de chiffre sorti d'une boîte noire.</span></li>
+      <li><b>03</b><span><strong>On signale, vous décidez.</strong>Impia ne constitue pas un conseil fiscal et ne déclare rien à votre place. Vous vérifiez, puis vous déclarez vous-même sur impots.gouv.fr.</span></li>
+      <li><b>04</b><span><strong>Vos données ne sont pas un produit.</strong>Ni compte, ni historique, ni revente. La version en ligne utilisera un modèle de Mistral AI, sur des serveurs en Europe, et ne conservera ni vos fichiers ni les résultats. Le moteur sera publié en open source (licence AGPL) pour tourner aussi en local, sur votre ordinateur. Rien de cela n'est encore en ligne ; la politique de confidentialité le dira noir sur blanc avant la bêta.</span></li>
+      <li><b>05</b><span><strong>On ne promet que ce qui existe.</strong>Impia est en développement. Cette page dit où on en est, pas où on aimerait être.</span></li>
     </ul>
   </section>
 
   <section>
+    <span class="label">Calendrier</span>
     <h2>Où on en est.</h2>
     <div class="timeline">
       <div class="tl done"><small>Avril 2026</small><span>Début du projet. <i>Première version du site et de la liste d'attente.</i></span></div>
       <div class="tl done"><small>Octobre 2026</small><span>Règles de calcul validées sur un jeu de dossiers de test. <i>Encaissé vs facturé, TVA, avoirs, acomptes, versement libératoire, écarts URSSAF : 10 cas sur 10.</i></span></div>
-      <div class="tl now"><small>Hiver 2026</small><span>Lecture des documents réels avec Mistral AI. <i>Mesure de la précision sur de vrais PDF, pas seulement sur des exemples.</i></span></div>
+      <div class="tl now"><small>Hiver 2026</small><span>Lecture des documents réels avec Mistral AI. <i>Application en ligne construite, pas encore déployée. Mesure de la précision sur de vrais PDF, pas seulement sur des exemples.</i></span></div>
       <div class="tl"><small>Février 2027</small><span>Bêta privée, gratuite, avec les inscrits de la liste. <i>Dix personnes, de vrais documents, des retours francs.</i></span></div>
-      <div class="tl"><small>Avril à juin 2027</small><span>Campagne de déclaration des revenus 2026. <i>Impia doit être prêt avant, ou attendre un an.</i></span></div>
+      <div class="tl"><small>Avril à juin 2027</small><span>Campagne de déclaration des revenus 2026, gratuite pour toute la saison. <i>Impia doit être prêt avant, ou attendre un an.</i></span></div>
     </div>
   </section>
 
   <section>
+    <span class="label">L'équipe</span>
     <h2>Qui construit Impia.</h2>
     <div class="who">
       <div class="av">A</div>
       <div>
         <p><strong>Ammar Ouhmoudou</strong>, fondateur. Il conçoit le produit, le site et le moteur de règles, en France. Impia est un projet indépendant, sans investisseur, construit avec les personnes qui l'utiliseront.</p>
-        <p style="margin-top:10px">La lecture des documents s'appuie sur Mistral AI. Les règles fiscales viennent des sources officielles (impots.gouv.fr, URSSAF, BOFiP) et sont relues à chaque campagne.</p>
-        <p style="margin-top:10px">Pour écrire : <strong>contact@impia.fr</strong>. Les retours directs, même durs, sont les plus utiles.</p>
+        <p>Dans la version en ligne, la lecture des documents s'appuiera sur Mistral AI. Les règles fiscales viennent des sources officielles (impots.gouv.fr, URSSAF, BOFiP) et sont relues à chaque campagne.</p>
+        <p>Pour écrire : <strong>contact@impia.fr</strong>. Les retours directs, même durs, sont les plus utiles.</p>
       </div>
     </div>
   </section>
-
-  <div class="cta">
-    <h2>Vous voulez être parmi <em>les dix premiers ?</em></h2>
-    <a href="/beta.html" class="btn">Rejoindre la bêta</a>
-  </div>
 </main>
-<footer><a href="/">Accueil</a><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><br><span style="display:block;margin-top:8px">© 2026 IMPIA · En développement · IMPIA ne constitue pas un conseil fiscal.</span></footer>
+
+<div class="end"><div class="wrap">
+  <h2>Vous voulez être parmi <em>les dix premiers ?</em></h2>
+  <a href="/beta.html" class="btn btn-primary">Rejoindre la bêta</a>
+</div></div>
+
+<footer class="mini"><a href="/">Accueil</a><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><span>© 2026 IMPIA · En développement · Pas un conseil fiscal</span><button type="button" class="theme-btn" data-theme-toggle>Thème clair</button></footer>
+<script src="/js/theme.js" defer></script>
 </body>
 </html>
