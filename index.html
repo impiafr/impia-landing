@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-  <title>IMPIA · Votre 2042-C-PRO de micro-entrepreneur, sans erreur de case</title>
-  <meta name="description" content="IMPIA (bêta privée début 2027) calculera votre chiffre d'affaires encaissé à partir de vos factures, relevés et documents URSSAF, indiquera la bonne case de la 2042-C-PRO et signalera les incohérences. Pour les micro-entrepreneurs (BIC / BNC). Gratuit pour la saison 2027."/>
+  <title>Impia · Ce que vous avez encaissé, ce que vous avez déclaré : l'écart avant la déclaration</title>
+  <meta name="description" content="Impia (bêta privée début 2027) lira vos factures, votre relevé et vos attestations URSSAF, retrouvera ce que vous avez réellement encaissé dans l'année, le comparera trimestre par trimestre à ce que vous avez déclaré, et vous montrera chaque écart avec sa source. Pour les micro-entrepreneurs (BIC / BNC). Gratuit pour la saison 2027."/>
   <meta name="theme-color" content="#08080A"/>
   <link rel="canonical" href="https://impia.fr/"/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://impia.fr/"/>
-  <meta property="og:title" content="IMPIA · Votre 2042-C-PRO, sans erreur de case"/>
-  <meta property="og:description" content="Bêta privée début 2027. IMPIA vérifiera votre déclaration de micro-entrepreneur case par case, à partir de vos propres documents."/>
+  <meta property="og:title" content="Impia · Déclaré à l'URSSAF, encaissé sur votre compte : l'écart avant la déclaration"/>
+  <meta property="og:description" content="Bêta privée début 2027. Impia retrouvera ce que vous avez réellement encaissé, le comparera à ce que vous avez déclaré trimestre par trimestre, et vous montrera chaque écart avec sa source."/>
   <meta property="og:locale" content="fr_FR"/>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   <script>try{if(localStorage.getItem('impia-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
@@ -31,12 +31,12 @@
   <div class="grid-bg" aria-hidden="true"></div>
   <div class="glow" aria-hidden="true"></div>
   <div class="wrap">
-    <span class="tag"><b>Bêta privée</b> · début 2027</span>
-    <h1>Votre 2042-C-PRO, sans erreur de case.</h1>
-    <p class="lead">Déposez vos factures, relevés et documents URSSAF. IMPIA calcule ce que vous avez réellement encaissé, indique la bonne case et signale ce qui ne colle pas. Vous vérifiez, puis vous déclarez vous-même.</p>
+    <span class="tag"><b>En développement</b> · bêta privée début 2027</span>
+    <h1>Vous avez déclaré 2&nbsp;000&nbsp;€. <em>Votre compte en a reçu 3&nbsp;000.</em></h1>
+    <p class="lead">Déposez vos factures, votre relevé et vos attestations URSSAF. Impia retrouve ce que vous avez réellement encaissé en 2026, le compare trimestre par trimestre à ce que vous avez déclaré, et vous montre chaque écart avec sa source. Vous vérifiez, puis vous déclarez vous-même.</p>
     <div class="hero-cta"><a href="/beta.html" class="btn btn-primary">Rejoindre la bêta</a><a href="#methode" class="btn btn-ghost">Voir la méthode</a></div>
     <div class="status"><span>Micro-BIC et micro-BNC</span><span>Gratuit pour la saison 2027</span><span>Vous déclarez vous-même</span></div>
-    <p class="hero-fine">Pour les micro-entrepreneurs en micro-BIC et micro-BNC. IMPIA ne constitue pas un conseil fiscal.</p>
+    <p class="hero-fine">Pour les micro-entrepreneurs en micro-BIC et micro-BNC. Impia ne constitue pas un conseil fiscal.</p>
   </div>
 
   <div class="wrap">
@@ -49,14 +49,15 @@
         <div class="doc"><i></i>facture_K-2.pdf<small>1 500</small></div>
         <div class="doc on"><i></i>facture_K-3.pdf<small>3 000</small></div>
         <div class="doc"><i></i>facture_K-4.pdf<small>1 000</small></div>
+        <div class="doc"><i></i>facture_K-5.pdf<small>→ 2027</small></div>
         <div class="doc"><i></i>releve_2026.pdf<small>4 vir.</small></div>
         <div class="doc"><i></i>urssaf_recap.pdf<small>4 trim.</small></div>
       </aside>
       <div class="main">
         <h4>Récapitulatif 2042-C-PRO</h4>
-        <div class="box"><span class="code">5HQ</span><div>Recettes micro-BNC 2026<div class="sub">4 encaissements · hors TVA · versement libératoire : non</div></div><span class="amt">7 500 €</span></div>
+        <div class="box"><span class="code">5HQ</span><div>Recettes encaissées en 2026<div class="sub">Activité libérale (BNC) · 4 virements reçus · hors TVA · sans versement libératoire → case 5HQ</div></div><span class="amt">7 500 €</span></div>
         <div class="flag"><div><b>Écart URSSAF au 3e trimestre : 1 000 €</b><br>Vous avez encaissé 3 000 € (facture K-3, virement du 30/08) mais déclaré 2 000 €. À vérifier avant de déclarer.</div></div>
-        <div class="chips"><span class="chip ok">Encaissé, pas facturé</span><span class="chip ok">Hors TVA</span><span class="chip ok">Case 5HY laissée vide</span><span class="chip">Sources : K-1, K-2, K-3, K-4</span></div>
+        <div class="chips"><span class="chip ok">Encaissé, pas facturé</span><span class="chip ok">Hors TVA</span><span class="chip ok">K-5 reportée sur 2027</span><span class="chip">Sources : K-1 à K-4, relevé, URSSAF</span></div>
       </div>
     </div>
   </div>
@@ -66,13 +67,13 @@
 <section class="statement center"><div class="wrap">
   <div class="sec-head center">
     <span class="label">Le problème</span>
-    <h2>Remplir la case prend dix minutes. <em>La remplir juste, c'est une autre histoire.</em></h2>
-    <p class="lead">Une case fausse change votre base d'imposition. Versement libératoire oublié, montant TTC, facture de décembre comptée trop tôt : les erreurs sont classiques, et personne ne les vérifie pour vous.</p>
+    <h2>L'URSSAF a vos déclarations. Votre banque a vos virements. <em>Personne ne compare les deux.</em></h2>
+    <p class="lead">Un trimestre déclaré trop bas, un virement de décembre arrivé en janvier, un montant TTC compté comme du HT : les écarts sont classiques, et ils se voient tard, au moment de la déclaration de revenus, quand il faut tout recompter.</p>
   </div>
   <div class="facts">
-    <div class="fact"><b>3 catégories</b><span>Ventes, prestations BIC, BNC : chacune a sa case et son abattement (71 %, 50 %, 34 %).</span></div>
-    <div class="fact"><b>2 jeux de cases</b><span>Avec ou sans versement libératoire. Se tromper, c'est payer deux fois.</span></div>
-    <div class="fact"><b>1 montant qui compte</b><span>Le chiffre d'affaires encaissé dans l'année, hors TVA, avant abattement.</span></div>
+    <div class="fact"><b>1 montant qui compte</b><span>Ce que vous avez réellement encaissé dans l'année, hors TVA : ni ce que vous avez facturé, ni le solde du compte.</span></div>
+    <div class="fact"><b>4 trimestres à faire coïncider</b><span>Ce que vous avez déclaré à l'URSSAF chaque trimestre doit correspondre à ce qui est arrivé sur votre compte.</span></div>
+    <div class="fact"><b>2 jeux de cases</b><span>Avec ou sans versement libératoire (par exemple 5HQ ou 5TE pour une activité libérale). Se tromper, c'est payer deux fois.</span></div>
   </div>
 </div></section>
 
@@ -82,24 +83,24 @@
     <h2>Quatre vérifications, <em>sources à l'appui.</em></h2>
   </div>
   <div class="feat">
-    <div class="copy"><span class="k">Encaissé, pas facturé</span><h2>La facture de décembre payée en janvier compte l'année suivante.</h2><p>IMPIA rapproche chaque facture du virement correspondant sur votre relevé et ne retient que ce qui a été reçu entre le 1er janvier et le 31 décembre.</p></div>
-    <div class="frag"><h4>Rapprochement factures · relevé</h4>
-      <div class="line"><div>V-103 · Marché de créateurs<small>émise 19/08 · encaissée 19/08/2026</small></div><span class="pillx g">2026</span></div>
-      <div class="line"><div>V-102 · Boutique Partenaire<small>émise 03/04 · encaissée 30/04/2026</small></div><span class="pillx g">2026</span></div>
-      <div class="line off"><div>V-104 · Lot Noël<small>émise 20/12/2026 · encaissée 12/01/2027</small></div><span class="pillx a">2027</span></div>
-      <div class="line"><div><b>Ventes encaissées 2026</b></div><span class="amt">4 190 €</span></div>
+    <div class="copy"><span class="k">Encaissé, pas facturé</span><h2>La facture de décembre payée en janvier compte l'année suivante.</h2><p>Impia rapproche chaque facture du virement correspondant sur votre relevé et ne retient que ce qui a été reçu entre le 1er janvier et le 31 décembre.</p></div>
+    <div class="frag"><h4>Rapprochement factures · relevé de Clara</h4>
+      <div class="line"><div>K-3 · Atelier Nord, mission d'août<small>émise 25/08 · encaissée 30/08/2026</small></div><span class="pillx g">2026</span></div>
+      <div class="line"><div>K-4 · Atelier Nord, solde<small>émise 05/11 · encaissée 20/11/2026</small></div><span class="pillx g">2026</span></div>
+      <div class="line off"><div>K-5 · Mission de décembre<small>émise 20/12/2026 · encaissée 12/01/2027</small></div><span class="pillx a">2027</span></div>
+      <div class="line"><div><b>Recettes encaissées 2026</b></div><span class="amt">7 500 €</span></div>
     </div>
   </div>
   <div class="feat">
-    <div class="copy"><span class="k">La bonne case, selon votre option</span><h2>Versement libératoire ou pas, ce ne sont pas les mêmes cases.</h2><p>IMPIA lit votre option sur le récapitulatif URSSAF et place le montant dans la bonne ligne. Essayez : la case change, le montant reste.</p></div>
+    <div class="copy"><span class="k">La bonne case, selon votre option</span><h2>Versement libératoire ou pas, ce ne sont pas les mêmes cases.</h2><p>Impia lit votre option sur l'attestation URSSAF et place le montant dans la bonne ligne. Essayez : la case change, le montant reste.</p></div>
     <div class="frag"><h4>Option versement libératoire</h4>
       <div class="toggle" role="group" aria-label="Versement libératoire"><button type="button" id="vlN" aria-pressed="true">Non</button><button type="button" id="vlO" aria-pressed="false">Oui</button></div>
-      <div class="box" style="margin-top:4px"><span class="code" id="vlCode">5HQ</span><div id="vlLbl">Recettes BNC, régime classique<div class="sub" id="vlSub">Abattement de 34 % appliqué par l'administration</div></div><span class="amt">6 140 €</span></div>
+      <div class="box" style="margin-top:4px"><span class="code" id="vlCode">5HQ</span><div id="vlLbl">Recettes d'activité libérale, régime classique<div class="sub" id="vlSub">Abattement de 34 % appliqué par l'administration</div></div><span class="amt">7 500 €</span></div>
       <div class="line off" id="vlWarn" hidden><div>5HQ laissée vide<small>Sinon vos recettes seraient imposées une seconde fois</small></div><span class="pillx g">évité</span></div>
     </div>
   </div>
   <div class="feat">
-    <div class="copy"><span class="k">Écart URSSAF</span><h2>Ce que vous avez encaissé doit correspondre à ce que vous avez déclaré.</h2><p>Trimestre par trimestre, IMPIA compare vos encaissements au récapitulatif URSSAF. Un trimestre sous-déclaré ou un virement oublié ressort tout de suite.</p></div>
+    <div class="copy"><span class="k">Écart URSSAF</span><h2>Ce que vous avez encaissé doit correspondre à ce que vous avez déclaré.</h2><p>Trimestre par trimestre, Impia compare ce qui est arrivé sur votre compte à ce que vous avez déclaré à l'URSSAF. Un trimestre déclaré trop bas ou un virement oublié ressort tout de suite.</p></div>
     <div class="frag"><h4>Encaissé vs déclaré · 2026</h4>
       <div class="chart">
         <div class="legend"><span><i></i>Déclaré à l'URSSAF</span><span><i class="e"></i>Encaissé sur le relevé</span></div>
@@ -121,12 +122,12 @@
     </div>
   </div>
   <div class="feat">
-    <div class="copy"><span class="k">Hors TVA, avoirs compris</span><h2>Chaque montant montre d'où il vient.</h2><p>TVA retirée quand vous la facturez, avoir remboursé déduit, achat fournisseur ignoré, virement personnel écarté. Rien n'est additionné sans sa source.</p></div>
-    <div class="frag"><h4>Formateur, redevable TVA</h4>
-      <div class="line"><div>FM-2 · Formation Python<small>3 600 € TTC → 3 000 € HT</small></div><span class="amt">3 000 €</span></div>
-      <div class="line"><div>AV-1 · Avoir remboursé le 20/06<small>1 jour annulé sur FM-2</small></div><span class="amt">−1 000 €</span></div>
-      <div class="line off"><div>CB Papeterie Centrale<small>achat fournisseur, ignoré</small></div><span class="pillx">hors CA</span></div>
-      <div class="line"><div><b>Prestations encaissées 2026</b></div><span class="amt">5 000 €</span></div>
+    <div class="copy"><span class="k">Rien d'autre que du chiffre d'affaires</span><h2>Chaque montant montre d'où il vient.</h2><p>Virement personnel écarté, remboursement ignoré, avoir déduit, TVA retirée si vous la facturez. Rien n'est additionné sans sa source.</p></div>
+    <div class="frag"><h4>Relevé de Clara · ce qui compte, ce qui ne compte pas</h4>
+      <div class="line"><div>Virement Atelier Nord<small>reçu le 30/04/2026 · facture K-2</small></div><span class="amt">1 500 €</span></div>
+      <div class="line off"><div>Virement depuis votre livret<small>500 € · pas du chiffre d'affaires</small></div><span class="pillx">écarté</span></div>
+      <div class="line off"><div>Remboursement d'une boutique en ligne<small>49 € · pas du chiffre d'affaires</small></div><span class="pillx">écarté</span></div>
+      <div class="line"><div><b>Recettes encaissées 2026</b></div><span class="amt">7 500 €</span></div>
     </div>
   </div>
 </div></section>
@@ -139,32 +140,32 @@
   </div>
   <div class="notifs" aria-hidden="true">
     <div class="notif"><i class="a">!</i><div>Écart URSSAF au T3<small>1 000 € d'écart entre encaissé et déclaré</small></div><span class="t">10:02</span></div>
-    <div class="notif"><i class="g">✓</i><div>TVA retirée sur FM-2<small>3 600 € TTC → 3 000 € HT</small></div><span class="t">10:02</span></div>
-    <div class="notif"><i>→</i><div>V-104 reportée sur 2027<small>encaissée le 12/01/2027</small></div><span class="t">10:01</span></div>
+    <div class="notif"><i class="g">✓</i><div>K-5 reportée sur 2027<small>encaissée le 12/01/2027</small></div><span class="t">10:02</span></div>
+    <div class="notif"><i>→</i><div>Virement personnel écarté<small>500 € depuis votre livret, pas du chiffre d'affaires</small></div><span class="t">10:01</span></div>
   </div>
 </div></section>
 
 <section id="comparer" class="center"><div class="wrap">
   <div class="sec-head center">
     <span class="label">Comparer</span>
-    <h2>Seul, avec un logiciel de compta, <em>ou avec IMPIA.</em></h2>
+    <h2>Pas besoin de changer de logiciel <em>pour vérifier votre déclaration.</em></h2>
   </div>
   <div class="cmp">
-    <div class="col"><h3>Seul, avec l'attestation URSSAF</h3><div class="price">0 €</div><ul><li>Dix minutes si tout est simple</li><li>Aucune vérification des encaissements</li><li>Le choix de la case repose sur vous</li></ul></div>
-    <div class="col"><h3>Logiciel de comptabilité</h3><div class="price">150 à 400 €<small>par an</small></div><ul><li>Déclaration incluse dans les offres supérieures</li><li>Il faut y migrer facturation ou banque</li><li>Conçu pour la gestion toute l'année</li></ul></div>
-    <div class="col hi"><h3>IMPIA</h3><div class="price">Gratuit en 2027<small>saison de déclaration des revenus 2026</small></div><ul><li>Vos documents tels qu'ils sont, rien à migrer</li><li>Vérification case par case, sources à l'appui</li><li>Écarts URSSAF et erreurs classiques signalés</li><li>Aucun prix décidé après 2027</li></ul></div>
+    <div class="col"><h3>Seul, avec l'attestation URSSAF</h3><div class="price">0 €</div><ul><li>Vous recopiez le montant de l'attestation</li><li>Aucune comparaison avec votre compte</li><li>Le choix de la case repose sur vous</li></ul></div>
+    <div class="col"><h3>Logiciel de comptabilité</h3><div class="price">150 à 400 €<small>par an</small></div><ul><li>Il faut y migrer facturation et banque</li><li>Conçu pour la gestion toute l'année</li><li>La vérification de fin d'année n'est pas son métier</li></ul></div>
+    <div class="col hi"><h3>Impia</h3><div class="price">Gratuit en 2027<small>saison de déclaration des revenus 2026 · aucune carte bancaire, aucun abonnement</small></div><ul><li>Vos documents tels qu'ils sont, rien à migrer</li><li>Encaissé contre déclaré, trimestre par trimestre</li><li>Chaque montant avec sa source</li><li>Aucun prix décidé après 2027</li></ul></div>
   </div>
-  <p class="src-note">Fourchette relevée sur les tarifs publics des principaux logiciels pour micro-entrepreneurs, octobre 2026. IMPIA sera gratuit pour toute la saison 2027 ; aucun prix n'est décidé pour la suite.</p>
+  <p class="src-note">Fourchette relevée sur les tarifs publics des principaux logiciels pour micro-entrepreneurs, octobre 2026. Impia sera gratuit pour toute la saison 2027, sans carte bancaire ; aucun prix n'est décidé pour la suite.</p>
 </div></section>
 
 <section id="documents" class="center"><div class="wrap">
   <div class="sec-head center">
     <span class="label">Vos documents</span>
     <h2>Où vont vos documents ?</h2>
-    <p class="lead">Ce que prévoit IMPIA pour la version en ligne, attendue début 2027.</p>
+    <p class="lead">Ce que prévoit Impia pour la version en ligne, attendue début 2027.</p>
   </div>
   <div class="docs">
-    <div class="doc-card"><span class="n">01</span><h3>« Impia, c'est ChatGPT ? »</h3><p>Non. Aucun compte, aucun historique, aucune conversation. Vous déposerez vos documents, vous lirez le récapitulatif, vous fermerez la page : il n'en restera rien.</p></div>
+    <div class="doc-card"><span class="n">01</span><h3>« Impia, c'est ChatGPT ? »</h3><p>Non, ni pour vos données ni pour la méthode. Aucun compte, aucun historique, aucune conversation : vous déposerez vos documents, vous lirez le récapitulatif, vous fermerez la page. Et Impia ne devine pas un total : il rapprochera chaque facture du virement correspondant, ne gardera que l'encaissé de l'année, comparera trimestre par trimestre à l'URSSAF et montrera la source de chaque montant.</p></div>
     <div class="doc-card"><span class="n">02</span><h3>« Qui lira mes documents ? »</h3><p>La version en ligne utilisera un modèle de Mistral AI (entreprise française), sur des serveurs en Europe. Impia lui transmettra le texte du document, recevra les montants et les dates, et ne conservera ni vos fichiers ni les résultats.</p></div>
     <div class="doc-card"><span class="n">03</span><h3>« Et en local ? »</h3><p>Le moteur d'Impia sera publié en open source (licence AGPL). Il pourra tourner entièrement sur votre propre ordinateur, avec un modèle local : rien ne sortira de la machine. C'est la version pour les plus prudents ; la version en ligne sera là pour tous les autres.</p></div>
   </div>
@@ -176,10 +177,10 @@
     <h2>Questions <em>fréquentes</em></h2>
   </div>
   <div class="faq">
-    <details><summary>IMPIA donne-t-il des conseils fiscaux ?</summary><p>Non. IMPIA lit vos documents, calcule et signale. Le choix final et la déclaration restent les vôtres, sur impots.gouv.fr. Pour une situation particulière, adressez-vous à un expert-comptable ou à votre service des impôts.</p></details>
-    <details><summary>Mon chiffre d'affaires n'est-il pas déjà pré-rempli par les impôts ?</summary><p>À ce jour, non pour les micro-entrepreneurs : l'administration l'a confirmé en mai 2026. Vous saisissez vous-même vos recettes. Si cela change, IMPIA servira à vérifier le montant pré-rempli.</p></details>
-    <details><summary>Combien ça coûte ?</summary><p>Rien pour toute la saison 2027, c'est-à-dire la déclaration des revenus 2026. Aucun prix n'est décidé pour la suite.</p></details>
-    <details><summary>Quand puis-je l'utiliser ?</summary><p>IMPIA est en développement et n'est pas encore ouvert. La bêta privée est prévue début 2027 (février), avant la campagne de déclaration des revenus 2026 (avril à juin 2027). Les inscrits sont invités en premier.</p></details>
+    <details><summary>Impia donne-t-il des conseils fiscaux ?</summary><p>Non. Impia lit vos documents, calcule et signale. Le choix final et la déclaration restent les vôtres, sur impots.gouv.fr. Pour une situation particulière, adressez-vous à un expert-comptable ou à votre service des impôts.</p></details>
+    <details><summary>Mon chiffre d'affaires n'est-il pas déjà pré-rempli par les impôts ?</summary><p>À ce jour, non pour les micro-entrepreneurs : l'administration l'a confirmé en mai 2026. Vous saisissez vous-même vos recettes. Si cela change, Impia servira à vérifier le montant pré-rempli.</p></details>
+    <details><summary>Combien ça coûte ?</summary><p>Rien pour toute la saison 2027, c'est-à-dire la déclaration des revenus 2026 : aucune carte bancaire, aucun abonnement automatique. Aucun prix n'est décidé pour la suite.</p></details>
+    <details><summary>Quand puis-je l'utiliser ?</summary><p>Impia n'est pas encore ouvert. La bêta privée est prévue début 2027, avant la campagne de déclaration des revenus 2026 (avril à juin 2027). Les inscrits sont invités en premier.</p></details>
   </div>
 </div></section>
 
@@ -188,18 +189,29 @@
   <div class="glow" aria-hidden="true"></div>
   <div class="wrap">
     <span class="tag"><b>Bêta privée</b> · début 2027</span>
-    <h2>Déclarez 2026 sans douter d'une case.</h2>
-    <p class="lead">Laissez votre email. Les inscrits sont invités en premier. Gratuit pour toute la saison 2027.</p>
+    <h2>Déclarez 2026 sans douter d'un montant.</h2>
+    <p class="lead">Laissez votre email. Les inscrits sont invités en premier. Gratuit pour toute la saison 2027, sans carte bancaire.</p>
     <div class="actions"><a href="/beta.html" class="btn btn-primary">Rejoindre la bêta</a></div>
-    <p class="fine">Deux données collectées : prénom et email, pour l'invitation. Désinscription en un message.</p>
+    <p class="fine">Impia est en développement. Deux données collectées : prénom et email, pour l'invitation. Désinscription en un message.</p>
   </div>
 </section>
 
+<section id="qui" class="center"><div class="wrap">
+  <div class="sec-head center">
+    <span class="label">Qui est derrière Impia</span>
+    <h2>Qui construit Impia.</h2>
+  </div>
+  <div class="who">
+    <p><b>Ammar Ouhmoudou</b>, fondateur. Il conçoit le produit, le site et le moteur de règles, en France. Impia est un projet indépendant, sans investisseur, construit avec les personnes qui l'utiliseront. Les règles fiscales viennent des sources officielles (impots.gouv.fr, URSSAF, BOFiP) et sont relues à chaque campagne.</p>
+    <p><a href="/pourquoi.html">Pourquoi Impia, et où en est le projet</a> · <a href="mailto:contact@impia.fr">contact@impia.fr</a></p>
+  </div>
+</div></section>
+
 <footer class="site"><div class="wrap">
-  <div class="brand"><a href="#top" class="logo"><svg class="wm" role="img" aria-label="impia"><use href="#impia-wm"/></svg></a><p>Votre déclaration de micro-entrepreneur, vérifiée case par case. Bêta privée prévue début 2027.</p></div>
+  <div class="brand"><a href="#top" class="logo"><svg class="wm" role="img" aria-label="impia"><use href="#impia-wm"/></svg></a><p>Ce que vous avez encaissé, ce que vous avez déclaré : l'écart avant la déclaration. Bêta privée prévue début 2027.</p></div>
   <div><h4>Produit</h4><a href="#methode">Méthode</a><a href="#documents">Vos documents</a><a href="#comparer">Comparer</a><a href="#faq">Questions</a><a href="/pourquoi.html">Pourquoi Impia</a></div>
   <div><h4>Légal</h4><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><span>contact@impia.fr</span></div>
-  <div class="foot-legal"><span>© 2026 IMPIA · Pas un conseil fiscal</span><button type="button" class="theme-btn" data-theme-toggle>Thème clair</button></div>
+  <div class="foot-legal"><span>© 2026 Impia · Pas un conseil fiscal</span><button type="button" class="theme-btn" data-theme-toggle>Thème clair</button></div>
 </div></footer>
 
 <script>
@@ -211,7 +223,7 @@
     box.classList.add('swapping');
     setTimeout(function(){
       document.getElementById('vlCode').textContent=vl?'5TE':'5HQ';
-      document.getElementById('vlLbl').firstChild.textContent=vl?'Recettes BNC au versement libératoire':'Recettes BNC, régime classique';
+      document.getElementById('vlLbl').firstChild.textContent=vl?'Recettes d’activité libérale, au versement libératoire':'Recettes d’activité libérale, régime classique';
       document.getElementById('vlSub').textContent=vl?'Déjà imposées via l’URSSAF : comptées pour le taux, pas taxées deux fois':'Abattement de 34 % appliqué par l’administration';
       box.classList.remove('swapping');},150);
     if(vl){warn.classList.add('entering');warn.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){warn.classList.remove('entering');});});}

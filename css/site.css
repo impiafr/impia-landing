@@ -2,7 +2,7 @@
    labels mono en capitales, pas d'ornement : filets fins, un seul accent de couleur (l'ambre des écarts).
    Sombre par défaut ; thème clair via data-theme="light" (bouton en pied de page). */
 :root{
-  --bg:#08080A; --bg-2:#0B0B0E; --paper:#0F0F12; --ink:#F4F4F5; --ink-2:#A1A1AA; --muted:#71717A;
+  --bg:#08080A; --bg-2:#0B0B0E; --paper:#0F0F12; --ink:#F4F4F5; --ink-2:#A1A1AA; --muted:#8B8B95;
   --line:rgba(255,255,255,.07); --line-2:rgba(255,255,255,.12); --line-3:rgba(255,255,255,.2);
   --violet:#7C66FF; --violet-ink:#B1A5FF; --violet-soft:rgba(124,102,255,.14); --violet-line:rgba(124,102,255,.35);
   --amber:#F2B84B; --amber-soft:rgba(242,184,75,.10); --amber-line:rgba(242,184,75,.3);
@@ -102,7 +102,7 @@ section{padding-block:112px;border-top:1px solid var(--line)}
 /* hero */
 .hero{position:relative;isolation:isolate;overflow:hidden;padding-top:96px;text-align:center}
 .hero .wrap{max-width:920px}
-.hero h1{font-size:clamp(38px,6.6vw,76px);margin:28px auto 22px;max-width:15ch}
+.hero h1{font-size:clamp(36px,6vw,70px);margin:28px auto 22px;max-width:19ch}
 .hero .lead{margin-inline:auto}
 .hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:34px}
 .status{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
@@ -176,7 +176,7 @@ section{padding-block:112px;border-top:1px solid var(--line)}
 .line .amt{font-family:var(--mono);white-space:nowrap}
 .line b{font-weight:600}
 .line[hidden]{display:none}
-.off{opacity:.45}
+.off{opacity:.6}
 .pillx{font-family:var(--mono);font-size:11px;padding:3px 8px;border-radius:6px;border:1px solid var(--line-2);color:var(--ink-2);white-space:nowrap}
 .pillx.a{color:var(--amber);border-color:var(--amber-line);background:var(--amber-soft)}
 .pillx.g{color:var(--green);border-color:color-mix(in srgb,var(--green) 30%,transparent);background:var(--green-soft)}
@@ -211,7 +211,7 @@ section{padding-block:112px;border-top:1px solid var(--line)}
 .notif i.g{border-color:color-mix(in srgb,var(--green) 30%,transparent);color:var(--green);background:var(--green-soft)}
 .notif small{display:block;color:var(--muted);font-size:12.5px}
 .notif .t{font-family:var(--mono);font-size:11px;color:var(--muted)}
-.notif:nth-child(2){opacity:.8}.notif:nth-child(3){opacity:.6}
+.notif:nth-child(2){opacity:.85}.notif:nth-child(3){opacity:.7}
 
 /* comparaison */
 .cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:left}
@@ -268,3 +268,9 @@ footer.site .brand p{margin-top:14px;max-width:36ch;color:var(--muted)}
 .theme-btn:hover{border-color:var(--line-3);color:var(--ink)}
 .theme-btn::before{content:'';width:8px;height:8px;border-radius:50%;border:1px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
 @media(max-width:700px){footer.site .wrap{grid-template-columns:1fr 1fr}footer.site .brand{grid-column:1/-1}}
+
+/* fondateur */
+.who{max-width:62ch;margin-inline:auto;display:grid;gap:14px;color:var(--ink-2);font-size:16px}
+.who b{color:var(--ink);font-weight:600}
+.who a{color:var(--ink);border-bottom:1px solid var(--line-3);transition:border-color 150ms ease}
+.who a:hover{border-color:var(--ink)}
