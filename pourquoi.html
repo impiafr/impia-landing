@@ -20,14 +20,14 @@
 .prose p strong{color:var(--ink);font-weight:500}
 .principles{list-style:none;display:grid;gap:10px;margin-top:8px}
 .principles li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;padding:18px;border-radius:12px}
-.principles b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--violet-ink);font-weight:500;line-height:1.9}
+.principles b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:500;line-height:1.9}
 .principles span{color:var(--ink-2);font-size:15px}
 .principles span strong{display:block;color:var(--ink);font-weight:500;margin-bottom:2px}
 .timeline{display:grid;margin-top:8px;border-left:1px solid var(--line-2);padding-left:24px}
 .tl{position:relative;padding:0 0 24px}
-.tl::before{content:'';position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:2px;background:var(--bg);border:1px solid var(--line-3)}
+.tl::before{content:'';position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--line-3)}
 .tl.done::before{background:var(--ink-2);border-color:var(--ink-2)}
-.tl.now::before{background:var(--violet);border-color:var(--violet);box-shadow:0 0 10px var(--violet)}
+.tl.now::before{background:var(--ink);border-color:var(--ink)}
 .tl small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
 .tl span{color:var(--ink);font-size:15.5px}
 .tl span i{font-style:normal;color:var(--ink-2)}
@@ -43,6 +43,7 @@
 .mini{border-top:1px solid var(--line);padding:28px 20px calc(28px + env(safe-area-inset-bottom,0px));font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px 20px;text-align:center}
 .mini a{color:var(--ink-2)}.mini a:hover{color:var(--ink)}
 @media(max-width:480px){.who{grid-template-columns:minmax(0,1fr)}}
+.tl span a{color:var(--ink);border-bottom:1px solid var(--line-3)}
 </style>
 </head>
 <body>
@@ -84,8 +85,8 @@
     <h2>Où on en est.</h2>
     <div class="timeline">
       <div class="tl done"><small>Avril 2026</small><span>Début du projet. <i>Première version du site et de la liste d'attente.</i></span></div>
-      <div class="tl done"><small>Octobre 2026</small><span>Règles de calcul validées sur un jeu de dossiers de test. <i>Encaissé vs facturé, TVA, avoirs, acomptes, versement libératoire, écarts URSSAF : 10 cas sur 10.</i></span></div>
-      <div class="tl now"><small>Hiver 2026</small><span>Lecture des documents réels avec Mistral AI. <i>Application en ligne construite, pas encore déployée. Mesure de la précision sur de vrais PDF, pas seulement sur des exemples.</i></span></div>
+      <div class="tl done"><small>Octobre 2026</small><span>Règles de calcul écrites et testées sur un premier jeu de 10 dossiers fictifs. <i>Encaissé plutôt que facturé, TVA, avoirs, acomptes, versement libératoire, écarts URSSAF&nbsp;: 10 sur 10, après corrections sur les premiers échecs.</i></span></div>
+      <div class="tl now"><small>Hiver 2026</small><span>Jeu de test porté à 20 dossiers fictifs&nbsp;; version en ligne construite, pas encore ouverte. <i>20 sur 20 le 10 décembre avec un modèle Mistral (le logiciel qui lit les documents) installé sur notre machine&nbsp;: les 17 premiers dossiers, puis les 3 nouveaux, la même nuit. Aucun vrai document traité à ce jour. <a href="/methode-de-test.html">Méthode de test publiée</a>.</i></span></div>
       <div class="tl"><small>Février 2027</small><span>Bêta privée, gratuite, avec les inscrits de la liste. <i>Dix personnes, de vrais documents, des retours francs.</i></span></div>
       <div class="tl"><small>Avril à juin 2027</small><span>Campagne de déclaration des revenus 2026, gratuite pour toute la saison. <i>Impia doit être prêt avant, ou attendre un an.</i></span></div>
     </div>
@@ -98,7 +99,7 @@
       <div class="av">A</div>
       <div>
         <p><strong>Ammar Ouhmoudou</strong>, fondateur. Il conçoit le produit, le site et le moteur de règles, en France. Impia est un projet indépendant, sans investisseur, construit avec les personnes qui l'utiliseront.</p>
-        <p>Dans la version en ligne, la lecture des documents s'appuiera sur Mistral AI. Les règles fiscales viennent des sources officielles (impots.gouv.fr, URSSAF, BOFiP) et sont relues à chaque campagne.</p>
+        <p>Dans la version en ligne, la lecture des documents s'appuiera sur Mistral AI. Les règles fiscales viennent des sources officielles (impots.gouv.fr, URSSAF, BOFiP) et seront relues à chaque campagne, la première étant celle de 2027.</p>
         <p>Pour écrire : <strong>contact@impia.fr</strong>. Les retours directs, même durs, sont les plus utiles.</p>
       </div>
     </div>
@@ -110,7 +111,7 @@
   <a href="/beta.html" class="btn btn-primary">Rejoindre la bêta</a>
 </div></div>
 
-<footer class="mini"><a href="/">Accueil</a><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><span>© 2026 Impia · Pas un conseil fiscal</span><button type="button" class="theme-btn" data-theme-toggle>Thème clair</button></footer>
+<footer class="mini"><a href="/">Accueil</a><a href="/methode-de-test.html">Méthode de test</a><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><span>© 2026 Impia · Pas un conseil fiscal</span><button type="button" class="theme-btn" data-theme-toggle>Thème clair</button></footer>
 <script src="/js/theme.js" defer></script>
 </body>
 </html>

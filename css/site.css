@@ -163,6 +163,9 @@ section{padding-block:112px;border-top:1px solid var(--line)}
 @media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}.fact{border-left:0;border-top:1px solid var(--line-2)}.fact:first-child{border-top:0}}
 
 /* fonctions */
+.fict{float:right;font-weight:400;letter-spacing:.04em;text-transform:none;color:var(--muted);opacity:.8}
+.status a{color:inherit;border-bottom:1px solid var(--line-3);transition:color 150ms ease,border-color 150ms ease}
+.status a:hover{color:var(--ink);border-color:var(--ink)}
 .feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding-block:56px;border-top:1px solid var(--line)}
 .feat:first-of-type{border-top:0;padding-top:0}
 .feat:nth-child(even) .copy{order:2}
