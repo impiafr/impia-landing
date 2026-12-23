@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pourquoi Impia · Impia</title>
-<meta name="theme-color" content="#08080A"/>
+<meta name="theme-color" content="#000000"/>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
 <script>try{if(localStorage.getItem('impia-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <link rel="stylesheet" href="/css/fonts.css"/>
@@ -33,13 +33,13 @@
 .tl span i{font-style:normal;color:var(--ink-2)}
 .who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;padding:22px;border-radius:14px}
 .who .av{width:52px;height:52px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg-2);display:grid;place-items:center;color:var(--ink);font-size:22px;font-weight:600;position:relative}
-.who .av::after{content:'';position:absolute;top:7px;right:7px;width:6px;height:6px;border-radius:1.5px;background:var(--violet)}
+.who .av::after{content:'';position:absolute;top:7px;right:7px;width:6px;height:6px;border-radius:1.5px;background:var(--accent)}
 .who p{margin:0 0 10px;font-size:15px}
 .who p:last-child{margin-bottom:0}
 .end{text-align:center;padding-block:72px 96px;border-top:1px solid var(--line)}
 .end h2{margin:0 auto 26px;max-width:18ch}
-.card.principles li,.principles li{background:var(--card),var(--paper);border:1px solid var(--line-2);box-shadow:var(--card-hi)}
-.who{background:var(--card),var(--paper);border:1px solid var(--line-2);box-shadow:var(--card-hi)}
+.card.principles li,.principles li{background:var(--paper);border:1px solid var(--line-2)}
+.who{background:var(--paper);border:1px solid var(--line-2)}
 .mini{border-top:1px solid var(--line);padding:28px 20px calc(28px + env(safe-area-inset-bottom,0px));font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px 20px;text-align:center}
 .mini a{color:var(--ink-2)}.mini a:hover{color:var(--ink)}
 @media(max-width:480px){.who{grid-template-columns:minmax(0,1fr)}}
@@ -51,7 +51,7 @@
 
 <nav class="nav"><div class="wrap"><a href="/" class="logo"><svg class="wm" role="img" aria-label="impia"><use href="#impia-wm"/></svg></a><a href="/beta.html" class="btn btn-primary btn-sm">Rejoindre la bêta</a></div></nav>
 
-<header class="hero"><div class="grid-bg" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
+<header class="hero">
   <div class="wrap">
   <span class="tag"><b>Pourquoi Impia</b></span>
   <h1>Personne ne vérifie <em>votre</em> déclaration.</h1>
