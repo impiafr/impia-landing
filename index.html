@@ -1,254 +1,230 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Impia · Vérifier sa 2042-C-PRO de micro-entrepreneur</title>
-  <meta name="description" content="Impia compare vos factures, vos relevés bancaires et vos déclarations URSSAF, montre les écarts et dit quel montant va dans quelle case. En développement.">
-  <link rel="canonical" href="https://www.impia.fr/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Impia">
-  <meta property="og:locale" content="fr_FR">
-  <meta property="og:url" content="https://www.impia.fr/">
-  <meta property="og:title" content="Avez-vous déclaré le bon montant à l'URSSAF&nbsp;?">
-  <meta property="og:description" content="Impia compare vos factures, vos relevés bancaires et vos déclarations URSSAF, montre les écarts et la source de chaque montant. En développement.">
-  <meta property="og:image" content="https://www.impia.fr/brand/partage.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Exemple fictif&nbsp;: 2&nbsp;000&nbsp;€ déclarés à l'URSSAF, 3&nbsp;000&nbsp;€ reçus des clients. Il manque 1&nbsp;000&nbsp;€.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="color-scheme" content="light dark">
-  <meta name="format-detection" content="telephone=no">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/brand/avatar.png">
-  <link rel="preload" href="/fonts/Figtree-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/site.css">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>Impia · Ce que vous avez encaissé, ce que vous avez déclaré : l'écart avant la déclaration</title>
+  <meta name="description" content="Impia (bêta privée début 2027) lira vos factures, votre relevé et vos attestations URSSAF, retrouvera ce que vous avez réellement encaissé dans l'année, le comparera trimestre par trimestre à ce que vous avez déclaré, et vous montrera chaque écart avec sa source. Pour les micro-entrepreneurs (BIC / BNC). Gratuit pour la saison 2027."/>
+  <meta name="theme-color" content="#000000"/>
+  <link rel="canonical" href="https://impia.fr/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://impia.fr/"/>
+  <meta property="og:title" content="Impia · Déclaré à l'URSSAF, encaissé sur votre compte : l'écart avant la déclaration"/>
+  <meta property="og:description" content="Bêta privée début 2027. Impia retrouvera ce que vous avez réellement encaissé, le comparera à ce que vous avez déclaré trimestre par trimestre, et vous montrera chaque écart avec sa source."/>
+  <meta property="og:locale" content="fr_FR"/>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <script>try{if(localStorage.getItem('impia-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+  <script>(function(){var p=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||navigator.userAgent;document.documentElement.setAttribute('data-os',/mac|iphone|ipad|ipod/i.test(p)?'mac':'win');})();</script>
+  <link rel="stylesheet" href="/css/fonts.css"/>
+  <link rel="stylesheet" href="/css/site.css"/>
 </head>
-<body class="accueil">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="impia-wm" viewBox="0 0 4653 2157"><g transform="translate(82.2,1568.5)"><g fill="currentColor"><path d="M355.25 -853.25V-119.5Q355.25 -95.5 362.875 -84.0Q370.5 -72.5 385.75 -67.75L429.0 -58.5Q441.25 -53.25 447.25 -46.375Q453.25 -39.5 453.25 -28.0Q453.25 -14.75 444.75 -7.375Q436.25 0.0 421 0H74.75Q60.75 0.0 52.0 -7.375Q43.25 -14.75 43.25 -28.0Q43.25 -39.0 49.25 -45.75Q55.25 -52.5 67 -58L112.25 -67.75Q127.5 -72.5 135.25 -84.0Q143.0 -95.5 143 -119V-714.5Q143.0 -732.25 137.375 -740.625Q131.75 -749.0 119.25 -751.5L60 -753Q48.75 -756.75 43.25 -763.375Q37.75 -770.0 37.75 -779.5Q37.75 -790.5 45.0 -798.125Q52.25 -805.75 68.0 -811.75L268.25 -873.75Q288.5 -881.0 301.25 -884.75Q314.0 -888.5 323.5 -888.5Q339.0 -888.5 347.125 -878.75Q355.25 -869.0 355.25 -853.25Z"/><path d="M828.75 -852.5V-118.5Q828.75 -94.25 835.75 -81.875Q842.75 -69.5 859.25 -64.25L905 -55Q924.5 -46.25 924.5 -27.75Q924.5 0.0 894.5 0.0H548.75Q533.75 0.0 525.375 -7.5Q517 -15 517.0 -27.75Q517.0 -38.25 522.875 -45.5Q528.75 -52.75 539.75 -58.0L586.0 -67.25Q602.75 -72.0 609.625 -83.125Q616.5 -94.25 616.5 -117.0V-715.0Q616.5 -733.5 611.25 -741.875Q606.0 -750.25 593 -753L532.5 -754.5Q521.25 -758.5 516.0 -765.0Q510.75 -771.5 510.75 -780.75Q510.75 -791.5 517.625 -799.25Q524.5 -807.0 541.5 -813.0L742.0 -875.25Q763.5 -883.25 775.25 -885.75Q787.0 -888.25 797.0 -888.25Q812.75 -888.25 820.75 -878.25Q828.75 -868.25 828.75 -852.5ZM807.5 -646.75 779.0 -678.75 816 -715Q915.25 -812.75 997.75 -852.875Q1080.25 -893.0 1155.25 -893.0Q1258.75 -893.0 1323.25 -826.375Q1387.75 -759.75 1387.75 -629.5V-119.0Q1387.75 -93.25 1395.25 -80.875Q1402.75 -68.5 1420.25 -63.25L1458.5 -55.0Q1478.0 -45.75 1478.0 -27.75Q1478 0 1447 0H1109.25Q1079.75 0.0 1079.75 -27.75Q1079.75 -46.25 1099.75 -55.0L1143.5 -63.75Q1163.5 -69.75 1170.25 -83.875Q1177 -98 1177.0 -124.5V-590.75Q1177.0 -677.25 1136.125 -721.875Q1095.25 -766.5 1029.25 -766.5Q983.25 -766.5 936.5 -745.625Q889.75 -724.75 840.25 -677.75ZM1363.0 -651.75 1334.75 -683.5 1370.5 -721.25Q1457.5 -813.0 1529.375 -853.0Q1601.25 -893.0 1674.25 -893.0Q1773.75 -893.0 1829.875 -830.0Q1886 -767 1902.0 -643.25L1970.75 -120.0Q1974.0 -94.5 1980.875 -82.375Q1987.75 -70.25 2004.75 -65.25L2042.0 -57.5Q2052.5 -52.25 2058.25 -45.375Q2064.0 -38.5 2064.0 -27.75Q2064.0 -14.75 2055.75 -7.375Q2047.5 0.0 2032.25 0.0H1687.25Q1657.75 0.0 1657.75 -27.75Q1657.75 -45.5 1678 -55L1721.75 -63.75Q1741.75 -69.5 1750.125 -83.5Q1758.5 -97.5 1755.25 -123.0L1694.0 -590.5Q1682.0 -677.5 1648.375 -722.0Q1614.75 -766.5 1551.75 -766.5Q1514.75 -766.5 1477.0 -746.875Q1439.25 -727.25 1394.5 -684.25Z"/><path d="M2394.75 -856.75V-735.0L2399.0 -719.5V349.5Q2399.0 373.75 2405.875 385.25Q2412.75 396.75 2429.5 401.25L2488.5 410.25Q2500.0 415.25 2505.625 422.5Q2511.25 429.75 2511.25 440.75Q2511.25 453.5 2503.0 461.0Q2494.75 468.5 2479.5 468.5H2123.5Q2109.0 468.5 2100.625 461.125Q2092.25 453.75 2092.25 440.75Q2092.25 430.0 2098.375 422.625Q2104.5 415.25 2116.5 409.75L2156.25 401.25Q2173.0 396.5 2179.875 385.125Q2186.75 373.75 2186.75 350.0V-719.75Q2186.75 -738.0 2181.375 -746.0Q2176 -754 2163.0 -756.75L2103.75 -758.25Q2091.75 -762.25 2086.625 -768.75Q2081.5 -775.25 2081.5 -784.75Q2081.5 -795.75 2088.375 -803.125Q2095.25 -810.5 2111.75 -816.75L2305.5 -877.5Q2328 -886 2340.375 -889.0Q2352.75 -892.0 2362.5 -892.0Q2378.25 -892.0 2386.5 -882.25Q2394.75 -872.5 2394.75 -856.75ZM2366.5 -650.0 2343.25 -687.75Q2411.25 -787.25 2494.75 -840.375Q2578.25 -893.5 2681.5 -893.5Q2786.0 -893.5 2866.5 -840.375Q2947.0 -787.25 2992.75 -689.75Q3038.5 -592.25 3038.5 -458.25Q3038.5 -306.25 2984.5 -198.625Q2930.5 -91.0 2838.125 -34.5Q2745.75 22.0 2630.25 22.0Q2527.75 22.0 2454.25 -23.5Q2380.75 -69.0 2333.75 -156.25L2370.25 -203.75Q2407.75 -129.5 2462.375 -92.75Q2517 -56 2582.75 -56.0Q2650.25 -56.0 2704.0 -95.75Q2757.75 -135.5 2789.0 -218.875Q2820.25 -302.25 2820.25 -432.25Q2820.25 -558.5 2790.875 -640.25Q2761.5 -722.0 2710.75 -762.375Q2660.0 -802.75 2595.0 -802.75Q2533.0 -802.75 2474.5 -764.625Q2416.0 -726.5 2366.5 -650.0Z"/><path d="M3442.25 -853.0V-119.0Q3442.25 -95.0 3449.25 -83.625Q3456.25 -72.25 3472.75 -67.25L3518.0 -58.25Q3529.5 -53.5 3535.125 -46.125Q3540.75 -38.75 3540.75 -27.75Q3540.75 -14.75 3532.5 -7.375Q3524.25 0.0 3509 0H3161.75Q3147 0 3138.75 -7.375Q3130.5 -14.75 3130.5 -27.75Q3130.5 -38.25 3136.0 -45.5Q3141.5 -52.75 3152.75 -57.75L3199.5 -67.25Q3216.25 -72.25 3223.125 -83.625Q3230 -95 3230.0 -118.5V-716Q3230.0 -734.25 3224.625 -742.25Q3219.25 -750.25 3206.25 -753.0L3147.0 -754.5Q3135.0 -758.5 3129.875 -765.0Q3124.75 -771.5 3124.75 -781.0Q3124.75 -792.0 3131.625 -799.5Q3138.5 -807.0 3155 -813L3355.25 -875.0Q3377.5 -883.0 3389.0 -885.625Q3400.5 -888.25 3410.5 -888.25Q3426.0 -888.25 3434.125 -878.5Q3442.25 -868.75 3442.25 -853.0ZM3327.5 -1035.25Q3266.5 -1035.25 3229.25 -1073.0Q3192.0 -1110.75 3192.0 -1168.75Q3192.0 -1227.25 3229.5 -1265.0Q3267.0 -1302.75 3327.5 -1302.75Q3388.75 -1302.75 3426.5 -1265.0Q3464.25 -1227.25 3464.25 -1169.0Q3464.25 -1110.75 3426.375 -1073.0Q3388.5 -1035.25 3327.5 -1035.25Z"/><path d="M4134.5 -107.75V-124.75L4121.0 -123.5V-684.75Q4121.0 -760.5 4086.875 -800.875Q4052.75 -841.25 3990.25 -841.25Q3927.0 -841.25 3894.5 -812.0Q3862.0 -782.75 3862 -743V-683.5Q3862.0 -633.25 3831.625 -603.75Q3801.25 -574.25 3749.0 -574.25Q3704.5 -574.25 3680.625 -598.875Q3656.75 -623.5 3656.75 -668.0Q3656.75 -724.75 3698.375 -776.375Q3740 -828 3821.75 -860.75Q3903.5 -893.5 4023.0 -893.5Q4177.75 -893.5 4255.75 -825.75Q4333.75 -758.0 4333.75 -636.0V-143.5Q4333.75 -113.5 4344.875 -98.0Q4356.0 -82.5 4377.0 -82.5Q4392.5 -82.5 4403.875 -90.375Q4415.25 -98.25 4420.0 -114.75Q4422.5 -119.0 4425.875 -121.5Q4429.25 -124.0 4433.75 -124.0Q4442 -124 4446.375 -117.375Q4450.75 -110.75 4450.75 -100.0Q4450.75 -74.75 4433.0 -47.25Q4415.25 -19.75 4379.375 -0.5Q4343.5 18.75 4289.0 18.75Q4215.0 18.75 4174.75 -16.125Q4134.5 -51.0 4134.5 -107.75ZM3614.0 -196.25Q3614.0 -310.25 3707.625 -378.375Q3801.25 -446.5 3979.25 -446.5Q4035.75 -446.5 4081.0 -436.375Q4126.25 -426.25 4161.5 -410.25L4148.0 -366.75Q4113.5 -382.25 4077.125 -391.0Q4040.75 -399.75 3996.75 -399.75Q3916.75 -399.75 3872.125 -355.25Q3827.5 -310.75 3827.5 -231.75Q3827.5 -155.5 3867.75 -115.25Q3908 -75 3972.25 -75.0Q4023.25 -75.0 4069.625 -98.5Q4116 -122 4147.25 -164.0L4163.0 -124.75Q4118.0 -56.25 4039.125 -18.625Q3960.25 19.0 3867.5 19.0Q3752 19 3683.0 -40.5Q3614 -100 3614.0 -196.25Z"/></g><circle cx="245.5" cy="-1169" r="134" fill="currentColor"/></g></symbol></svg>
 
-<a class="evitement" href="#contenu">Aller au contenu</a>
+<nav class="nav"><div class="wrap">
+  <a href="#top" class="logo"><svg class="wm" role="img" aria-label="impia"><use href="#impia-wm"/></svg></a>
+  <div class="nav-links"><a href="#methode">Vérifications</a><a href="#documents">Documents</a><a href="#comparer">Comparer</a><a href="#faq">Questions</a><a href="/pourquoi.html">Pourquoi</a></div>
+  <a href="/beta.html" class="btn btn-primary btn-sm">Rejoindre la bêta</a>
+</div></nav>
 
-<header class="tete">
-  <a class="logo" href="/" aria-label="Impia, accueil"><svg viewBox="120 265 4414 1773" aria-hidden="true"><use href="/brand/logo-wordmark-mono.svg#impia"/></svg></a>
-  <button class="menu" type="button" popovertarget="menu">Menu</button>
-  <nav id="menu" aria-label="Menu" popover>
-    <a href="/#methode">Comment ça marche</a>
-    <a href="/#exemple">Exemple</a>
-    <a href="/#documents">Vos documents</a>
-    <a href="/#faq">Questions</a>
-  </nav>
-  <a class="rejoindre" href="/beta.html"><span class="long">Rejoindre la liste d’attente</span><span class="court">Liste d’attente</span></a>
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="tag"><b>En développement</b> · bêta privée début 2027</span>
+    <h1>Vous avez déclaré 2&nbsp;000&nbsp;€. <em>Votre compte en a reçu 3&nbsp;000.</em></h1>
+    <p class="lead">Déposez vos factures, votre relevé et vos attestations URSSAF. Impia retrouve ce que vous avez réellement encaissé en 2026, le compare trimestre par trimestre à ce que vous avez déclaré, et vous montre chaque écart avec sa source. Vous vérifiez, puis vous déclarez vous-même.</p>
+    <div class="hero-cta"><a href="/beta.html" class="btn btn-primary">Rejoindre la bêta</a><a href="#methode" class="btn btn-ghost">Voir les vérifications</a></div>
+    <div class="status"><span>Micro-BIC et micro-BNC</span><span>Gratuit pour la saison 2027</span><span>Vous déclarez vous-même</span><span><a href="#qui">Projet indépendant, construit en France</a></span></div>
+    <p class="hero-fine">Pour les micro-entrepreneurs en micro-BIC et micro-BNC. Impia ne constitue pas un conseil fiscal.</p>
+  </div>
+
+  <div class="wrap">
+  <div class="win" aria-label="Aperçu du récapitulatif sur un dossier fictif">
+    <div class="win-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="title">Dossier 2026 · Clara, consultante (BNC) · exemple fictif</span><span class="ctrls" aria-hidden="true"><i><svg viewBox="0 0 10 10"><path d="M0 5h10"/></svg></i><i><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9"/></svg></i><i><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0 0 10"/></svg></i></span></div>
+    <div class="win-body">
+      <aside class="side">
+        <h4>Documents</h4>
+        <div class="doc"><i></i>facture_K-1.pdf<small>2 000</small></div>
+        <div class="doc"><i></i>facture_K-2.pdf<small>1 500</small></div>
+        <div class="doc on"><i></i>facture_K-3.pdf<small>3 000</small></div>
+        <div class="doc"><i></i>facture_K-4.pdf<small>1 000</small></div>
+        <div class="doc"><i></i>facture_K-5.pdf<small>→ 2027</small></div>
+        <div class="doc"><i></i>releve_2026.pdf<small>4 vir.</small></div>
+        <div class="doc"><i></i>urssaf_recap.pdf<small>4 trim.</small></div>
+      </aside>
+      <div class="main">
+        <h4>Récapitulatif 2042-C-PRO</h4>
+        <div class="box"><span class="code">5HQ</span><div>Recettes encaissées en 2026<div class="sub">Activité libérale (BNC) · 4 virements reçus · hors TVA · sans versement libératoire → case 5HQ</div></div><span class="amt">7 500 €</span></div>
+        <div class="flag"><div><b>Écart URSSAF au 3e trimestre : 1 000 €</b><br>Vous avez encaissé 3 000 € (facture K-3, virement du 30/08) mais déclaré 2 000 €. À vérifier avant de déclarer.</div></div>
+        <div class="chips"><span class="chip ok">Encaissé, pas facturé</span><span class="chip ok">Hors TVA</span><span class="chip ok">K-5 reportée sur 2027</span><span class="chip">Sources : K-1 à K-4, relevé, URSSAF</span></div>
+      </div>
+    </div>
+  </div>
+  </div>
 </header>
 
-<main id="contenu">
-
-<!-- L'affiche : deux montants qui devraient être égaux -->
-<div class="affiche">
-  <h1>Avez-vous déclaré le&nbsp;bon&nbsp;montant à&nbsp;l’URSSAF&nbsp;?</h1>
-
-  <figure class="pile">
-    <figcaption>Exemple fictif&nbsp;: Clara, consultante, 3<sup>e</sup>&nbsp;trimestre&nbsp;2026</figcaption>
-    <p><b>2&nbsp;000</b> <span><i>€</i> Déclaré à l’URSSAF</span></p>
-    <p><b>3&nbsp;000</b> <span><i>€</i> Reçu de ses clients</span></p>
-    <p class="manque">Il manque <strong>1&nbsp;000&nbsp;€</strong> dans&nbsp;sa&nbsp;déclaration.</p>
-  </figure>
-
-  <div class="propos">
-    <p>Impia compare vos factures, vos relevés bancaires et vos déclarations URSSAF. Il montre les écarts et dit quel montant va dans quelle case de votre déclaration de revenus (<span class="nb">2042-C-PRO</span>). C’est vous qui déclarez.</p>
-    <p class="actions"><a class="btn" href="/beta.html">Rejoindre la liste d’attente</a> <a href="#exemple">Voir l’exemple complet</a></p>
-    <p class="statut">En développement, pas encore ouvert</p>
-    <p class="note">Pour les micro-entrepreneurs<span class="detail">&nbsp;: vente, services ou activité libérale</span>. <span class="bloc">Gratuit pour la déclaration du printemps 2027.</span></p>
+<section class="statement center"><div class="wrap">
+  <div class="sec-head center">
+    <span class="label">Le problème</span>
+    <h2>L'URSSAF a vos déclarations. Votre banque a vos virements. <em>Personne ne compare les deux.</em></h2>
+    <p class="lead">Un trimestre déclaré trop bas, un virement de décembre arrivé en janvier, un montant TTC compté comme du HT : les écarts sont classiques, et ils se voient tard, au moment de la déclaration de revenus, quand il faut tout recompter.</p>
   </div>
-</div>
-
-<section class="volet" id="methode">
-  <h2>Comment ça marche</h2>
-  <p class="note">Exemple fictif</p>
-  <ol class="rangs" role="list">
-    <li>
-      <div><h3>Vous déposez vos documents</h3><p>Factures, relevés bancaires, déclarations URSSAF. Rien à retaper.</p></div>
-      <dl class="preuve"><div><dt>Facture K-3</dt><dd>3&nbsp;000&nbsp;€</dd></div></dl>
-    </li>
-    <li>
-      <div><h3>Impia compare</h3><p>Il cherche quel virement paie chaque facture. Puis il met l’argent reçu en face de ce que vous avez déclaré à l’URSSAF, trimestre par trimestre quand le document les détaille.</p></div>
-      <dl class="preuve"><div><dt>Virement reçu le 30/08/2026</dt><dd>3&nbsp;000&nbsp;€</dd></div></dl>
-    </li>
-    <li>
-      <div><h3>Vous vérifiez, puis vous déclarez</h3><p>Impia donne les cases à remplir, les points à vérifier et la source de chaque montant&nbsp;: quel document, quelle date. Vous recopiez sur impots.gouv.fr.</p></div>
-      <dl class="preuve"><div><dt>Case 5HQ</dt><dd>7&nbsp;500&nbsp;€</dd></div></dl>
-    </li>
-  </ol>
-</section>
-
-<section class="volet" id="exemple">
-  <h2>Ce qu’Impia trouve dans le dossier fictif de Clara</h2>
-  <div class="texte constat">
-    <h3>Un trimestre déclaré trop bas.</h3>
-    <p>Sur l’année, ses clients ont payé 7&nbsp;500&nbsp;€ et elle a déclaré 6&nbsp;500&nbsp;€&nbsp;: 1&nbsp;000&nbsp;€ à vérifier.</p>
+  <div class="facts">
+    <div class="fact"><b>1 montant qui compte</b><span>Ce que vous avez réellement encaissé dans l'année, hors TVA : ni ce que vous avez facturé, ni le solde du compte.</span></div>
+    <div class="fact"><b>4 trimestres à faire coïncider</b><span>Ce que vous avez déclaré à l'URSSAF chaque trimestre doit correspondre à ce qui est arrivé sur votre compte.</span></div>
+    <div class="fact"><b>2 jeux de cases</b><span>Avec ou sans versement libératoire (par exemple 5HQ ou 5TE pour une activité libérale). Se tromper, c'est payer deux fois.</span></div>
   </div>
+</div></section>
 
-  <figure class="annee">
-    <table role="table">
-      <thead role="rowgroup">
-        <tr role="row"><td role="cell"></td><th role="columnheader" scope="col">T1</th><th role="columnheader" scope="col">T2</th><th role="columnheader" scope="col">T3</th><th role="columnheader" scope="col">T4</th><th role="columnheader" scope="col">Année</th></tr>
-      </thead>
-      <tbody role="rowgroup">
-        <tr role="row"><th role="rowheader" scope="row">Déclaré à&nbsp;l’URSSAF</th><td role="cell">2&nbsp;000</td><td role="cell">1&nbsp;500</td><td role="cell">2&nbsp;000</td><td role="cell">1&nbsp;000</td><td role="cell">6&nbsp;500</td></tr>
-        <tr role="row"><th role="rowheader" scope="row">Reçu de ses&nbsp;clients</th><td role="cell">2&nbsp;000</td><td role="cell">1&nbsp;500</td><td role="cell">3&nbsp;000</td><td role="cell">1&nbsp;000</td><td role="cell">7&nbsp;500</td></tr>
-        <tr role="row" class="ecart"><th role="rowheader" scope="row">Il manque</th><td role="cell"></td><td role="cell"></td><td role="cell">1&nbsp;000&nbsp;€</td><td role="cell"></td><td role="cell">1&nbsp;000</td></tr>
-      </tbody>
-    </table>
-    <figcaption>Récapitulatif 2026 en euros, exemple fictif</figcaption>
-  </figure>
-
-  <div class="rangs">
-    <div>
-      <div class="constat">
-        <h3>Une facture de décembre payée en janvier.</h3>
-        <p>Elle compte pour 2027, pas pour 2026.</p>
+<section id="methode"><div class="wrap">
+  <div class="sec-head">
+    <span class="label">Vérifications</span>
+    <h2>Quatre vérifications, <em>sources à l'appui.</em></h2>
+    <p class="lead">Tous les chiffres de cette page viennent d'un seul dossier fictif : Clara, consultante en activité libérale, revenus 2026. Aucune donnée réelle.</p>
+  </div>
+  <div class="feat">
+    <div class="copy"><span class="k">Encaissé, pas facturé</span><h2>La facture de décembre payée en janvier compte l'année suivante.</h2><p>Impia rapproche chaque facture du virement correspondant sur votre relevé et ne retient que ce qui a été reçu entre le 1er janvier et le 31 décembre.</p></div>
+    <div class="frag"><h4>Rapprochement factures · relevé de Clara <span class="fict">exemple fictif</span></h4>
+      <div class="line"><div>K-3 · Atelier Nord, mission d'août<small>émise 25/08 · encaissée 30/08/2026</small></div><span class="pillx g">2026</span></div>
+      <div class="line"><div>K-4 · Atelier Nord, solde<small>émise 05/11 · encaissée 20/11/2026</small></div><span class="pillx g">2026</span></div>
+      <div class="line off"><div>K-5 · Mission de décembre<small>émise 20/12/2026 · encaissée 12/01/2027</small></div><span class="pillx a">2027</span></div>
+      <div class="line"><div><b>Recettes encaissées 2026</b></div><span class="amt">7 500 €</span></div>
+    </div>
+  </div>
+  <div class="feat">
+    <div class="copy"><span class="k">La bonne case, selon votre option</span><h2>Versement libératoire ou pas, ce ne sont pas les mêmes cases.</h2><p>Impia lit votre option sur l'attestation URSSAF et place le montant dans la bonne ligne. Essayez : la case change, le montant reste.</p></div>
+    <div class="frag"><h4>Option versement libératoire <span class="fict">exemple fictif</span></h4>
+      <div class="toggle" role="group" aria-label="Versement libératoire"><button type="button" id="vlN" aria-pressed="true">Non</button><button type="button" id="vlO" aria-pressed="false">Oui</button></div>
+      <div class="box" style="margin-top:4px"><span class="code" id="vlCode">5HQ</span><div id="vlLbl">Recettes d'activité libérale, régime classique<div class="sub" id="vlSub">Abattement de 34 % appliqué par l'administration</div></div><span class="amt">7 500 €</span></div>
+      <div class="line off" id="vlWarn" hidden><div>5HQ laissée vide<small>Sinon vos recettes seraient imposées une seconde fois</small></div><span class="pillx g">évité</span></div>
+    </div>
+  </div>
+  <div class="feat">
+    <div class="copy"><span class="k">Écart URSSAF</span><h2>Ce que vous avez encaissé doit correspondre à ce que vous avez déclaré.</h2><p>Trimestre par trimestre, Impia compare ce qui est arrivé sur votre compte à ce que vous avez déclaré à l'URSSAF. Un trimestre déclaré trop bas ou un virement oublié ressort tout de suite.</p></div>
+    <div class="frag"><h4>Encaissé vs déclaré · 2026 <span class="fict">exemple fictif</span></h4>
+      <div class="chart">
+        <div class="legend"><span><i></i>Déclaré à l'URSSAF</span><span><i class="e"></i>Encaissé sur le relevé</span></div>
+        <svg viewBox="0 0 400 176" role="img" aria-label="Encaissé contre déclaré par trimestre : 1 000 € d'écart au troisième trimestre">
+          <line class="g" x1="44" x2="392" y1="20" y2="20"/><line class="g" x1="44" x2="392" y1="63.3" y2="63.3"/><line class="g" x1="44" x2="392" y1="106.7" y2="106.7"/>
+          <text x="38" y="23.3" text-anchor="end">3 000</text><text x="38" y="66.6" text-anchor="end">2 000</text><text x="38" y="110" text-anchor="end">1 000</text>
+          <rect class="d" x="59.5" y="63.3" width="26" height="86.7" rx="2"/><rect class="e" x="89.5" y="63.3" width="26" height="86.7" rx="2"/>
+          <rect class="d" x="146.5" y="85" width="26" height="65" rx="2"/><rect class="e" x="176.5" y="85" width="26" height="65" rx="2"/>
+          <rect class="d" x="233.5" y="63.3" width="26" height="86.7" rx="2"/><rect class="w" x="263.5" y="20" width="26" height="130" rx="2"/>
+          <line class="gap" x1="228" x2="296" y1="63.3" y2="63.3"/>
+          <rect class="d" x="320.5" y="106.7" width="26" height="43.3" rx="2"/><rect class="e" x="350.5" y="106.7" width="26" height="43.3" rx="2"/>
+          <line class="ax" x1="44" x2="392" y1="150" y2="150"/>
+          <text class="v" x="87.5" y="57" text-anchor="middle">2 000</text><text class="v" x="174.5" y="79" text-anchor="middle">1 500</text><text class="v vw" x="276.5" y="14" text-anchor="middle">3 000</text><text class="v" x="348.5" y="100.7" text-anchor="middle">1 000</text>
+          <text x="87.5" y="168" text-anchor="middle">T1</text><text x="174.5" y="168" text-anchor="middle">T2</text><text x="261.5" y="168" text-anchor="middle">T3</text><text x="348.5" y="168" text-anchor="middle">T4</text>
+        </svg>
       </div>
-      <dl class="preuve">
-        <div><dt>Facture K-5 émise</dt><dd>20/12/2026</dd></div>
-        <div><dt>Facture K-5 payée</dt><dd>12/01/2027</dd></div>
-      </dl>
-    </div>
-    <div>
-      <div class="constat">
-        <h3>549&nbsp;€ qui ne sont pas du chiffre d’affaires.</h3>
-        <p>Un virement de son livret et un remboursement&nbsp;: écartés, et listés à part.</p>
-      </div>
-      <div>
-        <dl class="preuve">
-          <div><dt>Virement de son livret</dt><dd><s>500&nbsp;€</s></dd></div>
-          <div><dt>Remboursement d’une boutique en ligne</dt><dd><s>49&nbsp;€</s></dd></div>
-        </dl>
-        <p class="note exemple-fictif">Exemple fictif</p>
-      </div>
+      <div class="line" style="border-top:1px solid var(--line)"><div>Écart détecté au T3<small>déclaré 2 000 € · encaissé 3 000 €</small></div><span class="pillx a">à vérifier</span></div>
     </div>
   </div>
-
-  <!-- « Oui » fait passer le montant de la 5HQ à la 5TE (CSS, sans script) -->
-  <div class="bonne-case">
-    <div class="texte constat">
-      <h3>La bonne case.</h3>
-      <p>7&nbsp;500&nbsp;€ dans la case&nbsp;5HQ. Si elle payait déjà l’impôt avec ses cotisations (versement libératoire), ce serait la&nbsp;5TE&nbsp;: dans la&nbsp;5HQ, l’impôt serait compté deux fois.</p>
-    </div>
-    <fieldset class="choix">
-      <legend>Versement libératoire</legend>
-      <label><input type="radio" name="vl" id="non" checked>Non</label>
-      <label><input type="radio" name="vl" id="oui">Oui</label>
-    </fieldset>
-    <figure class="cases">
-      <p class="case hq"><b><span>5HQ</span><span>7&nbsp;500</span></b> <span>Recettes (micro-BNC)</span></p>
-      <p class="case te"><b><span>5TE</span><span>7&nbsp;500</span></b> <span>Recettes BNC, versement libératoire</span></p>
-      <figcaption>Formulaire <span class="nb">2042-C-PRO</span>, en euros, exemple fictif</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="volet" id="documents">
-  <h2>Où vont vos documents&nbsp;?</h2>
-  <p class="texte">Voici ce que fait déjà le code d’Impia.</p>
-  <div class="rangs">
-    <div>
-      <h3>Impia ne les garde pas</h3>
-      <p>Vos fichiers passent par le serveur d’Impia, hébergé par Vercel à Francfort, sans y être enregistrés. Ni compte, ni historique. Fermez la page, le résultat disparaît.</p>
-    </div>
-    <div>
-      <h3>Sans IA quand c’est possible</h3>
-      <p>Un relevé bancaire en CSV ou Excel n’est montré à aucune IA. Certains relevés PDF et certaines factures électroniques non plus.</p>
-    </div>
-    <div>
-      <h3>Sinon, une IA lit et&nbsp;Impia&nbsp;contrôle</h3>
-      <div>
-        <p>Le texte est envoyé à Mistral&nbsp;AI, entreprise française, sur des serveurs en Europe. Les IBAN, numéros de carte, téléphones et emails reconnus sont masqués avant&nbsp;; les noms, les adresses et les montants restent. Si l’IA invente un total ou un virement, Impia le signale.</p>
-        <p><a class="seul" href="/methode-de-test.html#promesses">Voir les tests qui le vérifient</a></p>
-      </div>
+  <div class="feat">
+    <div class="copy"><span class="k">Rien d'autre que du chiffre d'affaires</span><h2>Chaque montant montre d'où il vient.</h2><p>Virement personnel écarté, remboursement ignoré, avoir déduit, TVA retirée si vous la facturez. Rien n'est additionné sans sa source.</p></div>
+    <div class="frag"><h4>Relevé de Clara · ce qui compte, ce qui ne compte pas <span class="fict">exemple fictif</span></h4>
+      <div class="line"><div>Virement Atelier Nord<small>reçu le 30/04/2026 · facture K-2</small></div><span class="amt">1 500 €</span></div>
+      <div class="line off"><div>Virement depuis votre livret<small>500 € · pas du chiffre d'affaires</small></div><span class="pillx">écarté</span></div>
+      <div class="line off"><div>Remboursement d'une boutique en ligne<small>49 € · pas du chiffre d'affaires</small></div><span class="pillx">écarté</span></div>
+      <div class="line"><div><b>Recettes encaissées 2026</b></div><span class="amt">7 500 €</span></div>
     </div>
   </div>
+</div></section>
 
-  <!-- Le vrai texte de la facture K-3 (testset/cases/08_urssaf_ecart), passé dans le vrai masquage (pipeline/redact.py) -->
-  <figure class="envoi">
-    <dl>
-      <div><dt>Clara EXEMPLAIRE - <span class="nb">Consultante (BNC)</span><br>Client&nbsp;: Startup Kiwi</dt><dd>Les noms restent</dd></div>
-      <div><dt>Total 3000.00&nbsp;EUR</dt><dd>Les montants restent</dd></div>
-      <div><dt>Paiement par virement - <span class="nb">IBAN <b>[IBAN]</b> (fictif)</span></dt><dd>L’IBAN est masqué</dd></div>
-    </dl>
-    <figcaption>Facture K-3, extrait du texte envoyé à l’IA, exemple fictif</figcaption>
-  </figure>
-
-  <div class="rangs">
-    <div class="a-savoir">
-      <h3>À savoir</h3>
-      <p>Un scan est envoyé entier, sans masquage. Mistral&nbsp;AI peut garder 30&nbsp;jours ce qu’il reçoit, pour repérer les abus.</p>
-    </div>
+<section class="center"><div class="wrap">
+  <div class="sec-head center">
+    <span class="label">Signalements</span>
+    <h2>Vous ne cherchez plus. <em>On vous montre.</em></h2>
+    <p class="lead">Chaque point d'attention arrive avec le document et la date qui le justifient. Vous décidez, vous déclarez. (Exemple fictif, même dossier.)</p>
   </div>
-</section>
-
-<section class="volet discret" id="qui">
-  <h2>Qui construit Impia</h2>
-  <div class="texte">
-    <p>Ammar Ouhmoudou, en France. Les règles viennent des pages officielles des impôts et de l’URSSAF. Le code est public&nbsp;: chacun peut le lire et relancer les tests.</p>
-    <p class="liens"><a href="https://github.com/impiafr/impia">Le code sur GitHub</a> <a href="/pourquoi.html">Pourquoi Impia</a> <a href="mailto:contact@impia.fr">contact@impia.fr</a></p>
+  <div class="notifs" aria-hidden="true">
+    <div class="notif"><i class="a">!</i><div>Écart URSSAF au T3<small>1 000 € d'écart entre encaissé et déclaré</small></div><span class="t">10:02</span></div>
+    <div class="notif"><i class="g">✓</i><div>K-5 reportée sur 2027<small>encaissée le 12/01/2027</small></div><span class="t">10:02</span></div>
+    <div class="notif"><i>→</i><div>Virement personnel écarté<small>500 € depuis votre livret, pas du chiffre d'affaires</small></div><span class="t">10:01</span></div>
   </div>
-</section>
+</div></section>
 
-<section class="volet" id="comparer">
-  <h2>À la main, avec&nbsp;un&nbsp;logiciel, ou&nbsp;avec&nbsp;Impia</h2>
-  <table class="facons" role="table">
-    <tbody role="rowgroup">
-      <tr role="row"><th role="rowheader" scope="row">À la main</th><td role="cell">Vous recopiez le total de l’attestation URSSAF. Si un trimestre a été mal déclaré, l’erreur est recopiée avec.</td><td role="cell" class="prix">0&nbsp;€</td></tr>
-      <tr role="row"><th role="rowheader" scope="row">Avec un logiciel de comptabilité</th><td role="cell">Le total est juste si toutes vos recettes y&nbsp;sont depuis janvier.</td><td role="cell" class="prix">180 à 400&nbsp;€ <small>par an</small></td></tr>
-      <tr role="row"><th role="rowheader" scope="row">Avec Impia</th><td role="cell">Vous déposez les documents que vous avez déjà. Vos encaissements sont comparés à ce que vous avez déclaré.</td><td role="cell" class="prix">Gratuit <small>pour la déclaration du&nbsp;printemps&nbsp;2027</small></td></tr>
-    </tbody>
+<section id="comparer"><div class="wrap">
+  <div class="sec-head">
+    <h2>À la main, avec un logiciel, ou avec Impia</h2>
+  </div>
+  <table class="ways">
+    <tr><th scope="row">À la main</th><td>Vous recopiez le total de l'attestation URSSAF. Si un trimestre a été mal déclaré, l'erreur est recopiée avec.</td><td class="cost">0&nbsp;€</td></tr>
+    <tr><th scope="row">Avec un logiciel de comptabilité</th><td>Le total est juste si toutes vos recettes y sont depuis janvier.</td><td class="cost">180 à 400&nbsp;€ par an</td></tr>
+    <tr><th scope="row">Avec Impia</th><td>Vous déposez les documents que vous avez déjà. Vos encaissements sont comparés, trimestre par trimestre, à ce que vous avez déclaré.</td><td class="cost">Gratuit en 2027</td></tr>
   </table>
-  <p class="note">Logiciels&nbsp;: formules avec aide à la déclaration de revenus, prix hors taxes relevés en décembre&nbsp;2026. Impia&nbsp;: sans carte bancaire&nbsp;; le prix ensuite n’est pas décidé.</p>
-</section>
+  <p class="src-note">Logiciels : formules avec aide à la déclaration de revenus, prix hors taxes relevés en décembre 2026. Impia : sans carte bancaire ; le prix après 2027 n'est pas décidé.</p>
+</div></section>
 
-<section class="volet discret" id="faq">
-  <h2>Questions</h2>
-  <div class="texte questions">
-    <div>
-      <h3>Est-ce que ça marche déjà&nbsp;?</h3>
-      <p>Sur des dossiers fictifs, oui&nbsp;: 20&nbsp;sur&nbsp;20 le 10&nbsp;décembre&nbsp;2026, après corrections. Le code a changé depuis, ces tests sont à refaire. Aucun vrai document n’a encore été traité. <a href="/methode-de-test.html">Lire la méthode de test</a>.</p>
-    </div>
-    <div>
-      <h3>Quand pourrai-je l’utiliser&nbsp;?</h3>
-      <p>L’objectif est début 2027, avant la déclaration des revenus 2026. Les inscrits sont prévenus en premier.</p>
-    </div>
-    <div>
-      <h3>Est-ce un conseil fiscal&nbsp;?</h3>
-      <p>Non. Impia calcule et signale, vous décidez. En cas de doute, demandez à votre service des impôts ou à un expert-comptable.</p>
-    </div>
+<section id="documents" class="center"><div class="wrap">
+  <div class="sec-head center">
+    <span class="label">Vos documents</span>
+    <h2>Où vont vos documents ?</h2>
+    <p class="lead">Ce que prévoit Impia pour la version en ligne, attendue début 2027.</p>
+  </div>
+  <div class="docs">
+    <div class="doc-card"><span class="n">01</span><h3>« Impia, c'est ChatGPT ? »</h3><p>Non, ni pour vos données ni pour la méthode. Aucun compte, aucun historique, aucune conversation : vous déposerez vos documents, vous lirez le récapitulatif, vous fermerez la page. Et Impia ne devine pas un total : il rapprochera chaque facture du virement correspondant, ne gardera que l'encaissé de l'année, comparera trimestre par trimestre à l'URSSAF et montrera la source de chaque montant.</p></div>
+    <div class="doc-card"><span class="n">02</span><h3>« Qui lira mes documents ? »</h3><p>La version en ligne utilisera un modèle de Mistral AI (entreprise française), sur des serveurs en Europe. Impia lui transmettra le texte du document, recevra les montants et les dates, et ne conservera ni vos fichiers ni les résultats. Pour un PDF scanné sans texte, ce sont les pages du fichier qui partent, pour la lecture optique, 20 pages au plus.</p></div>
+    <div class="doc-card"><span class="n">03</span><h3>« Et en local ? »</h3><p>Le moteur d'Impia sera publié en open source (licence AGPL). Il pourra tourner entièrement sur votre propre ordinateur, avec un modèle local : rien ne sortira de la machine. C'est la version pour les plus prudents ; la version en ligne sera là pour tous les autres.</p></div>
+  </div>
+</div></section>
+
+<section id="faq" class="center"><div class="wrap">
+  <div class="sec-head center">
+    <span class="label">Questions</span>
+    <h2>Questions <em>fréquentes</em></h2>
+  </div>
+  <div class="faq">
+    <details><summary>Impia donne-t-il des conseils fiscaux ?</summary><p>Non. Impia lit vos documents, calcule et signale. Le choix final et la déclaration restent les vôtres, sur impots.gouv.fr. Pour une situation particulière, adressez-vous à un expert-comptable ou à votre service des impôts.</p></details>
+    <details><summary>Mon chiffre d'affaires n'est-il pas déjà pré-rempli par les impôts ?</summary><p>À ce jour, non pour les micro-entrepreneurs : l'administration l'a confirmé en mai 2026. Vous saisissez vous-même vos recettes. Si cela change, Impia servira à vérifier le montant pré-rempli.</p></details>
+    <details><summary>Combien ça coûte ?</summary><p>Rien pour toute la saison 2027, c'est-à-dire la déclaration des revenus 2026 : aucune carte bancaire, aucun abonnement automatique. Aucun prix n'est décidé pour la suite.</p></details>
+    <details><summary>Quand puis-je l'utiliser ?</summary><p>Impia n'est pas encore ouvert. La bêta privée est prévue début 2027, avant la campagne de déclaration des revenus 2026 (avril à juin 2027). Les inscrits sont invités en premier.</p></details>
+  </div>
+</div></section>
+
+<section class="cta" id="liste">
+  <div class="wrap">
+    <span class="tag"><b>Bêta privée</b> · début 2027</span>
+    <h2>Déclarez 2026 sans douter d'un montant.</h2>
+    <p class="lead">Laissez votre email. Les inscrits sont invités en premier. Gratuit pour toute la saison 2027, sans carte bancaire.</p>
+    <div class="actions"><a href="/beta.html" class="btn btn-primary">Rejoindre la bêta</a></div>
+    <p class="fine">Impia est en développement. Deux données collectées : prénom et email, pour l'invitation. Désinscription en un message.</p>
   </div>
 </section>
 
-</main>
+<section id="qui"><div class="wrap">
+  <div class="sec-head">
+    <h2>Qui construit Impia</h2>
+  </div>
+  <div class="who">
+    <p>Ammar Ouhmoudou, en France. Les règles viennent des pages officielles des impôts et de l'URSSAF. Le code du moteur est <a href="https://github.com/impiafr/impia">public</a>, et la <a href="/methode-de-test.html">méthode de test</a> aussi.</p>
+    <p>Une question : <a href="mailto:contact@impia.fr">contact@impia.fr</a></p>
+  </div>
+</div></section>
 
-<div class="fin">
-  <section id="liste">
-    <h2>On vous écrit à&nbsp;l’ouverture</h2>
-    <div class="texte">
-      <p>Laissez votre prénom et votre email. Pour vous désinscrire, un message suffit.</p>
-      <p class="actions"><a class="btn" href="/beta.html">Rejoindre la liste d’attente</a></p>
-    </div>
-  </section>
-  <footer>
-    <p>© 2026 Impia · Pas un conseil fiscal</p>
-    <ul role="list">
-      <li><a href="/pourquoi.html">Pourquoi Impia</a></li>
-      <li><a href="/methode-de-test.html">Méthode de test</a></li>
-      <li><a href="https://github.com/impiafr/impia">Code source</a></li>
-    </ul>
-    <ul role="list">
-      <li><a href="/mentions-legales.html">Mentions légales</a></li>
-      <li><a href="/confidentialite.html">Confidentialité</a></li>
-      <li><a href="mailto:contact@impia.fr">contact@impia.fr</a></li>
-    </ul>
-  </footer>
-</div>
+<footer class="site"><div class="wrap">
+  <div class="brand"><a href="#top" class="logo"><svg class="wm" role="img" aria-label="impia"><use href="#impia-wm"/></svg></a><p>Ce que vous avez encaissé, ce que vous avez déclaré : l'écart avant la déclaration. Bêta privée prévue début 2027.</p></div>
+  <div><h4>Produit</h4><a href="#methode">Vérifications</a><a href="#documents">Vos documents</a><a href="#comparer">Comparer</a><a href="#faq">Questions</a><a href="/pourquoi.html">Pourquoi Impia</a><a href="/methode-de-test.html">Méthode de test</a></div>
+  <div><h4>Légal</h4><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><span>contact@impia.fr</span></div>
+  <div class="foot-legal"><span>© 2026 Impia · Pas un conseil fiscal</span><button type="button" class="theme-btn" data-theme-toggle>Thème clair</button></div>
+</div></footer>
 
+<script>
+(function(){
+  var n=document.getElementById('vlN'),o=document.getElementById('vlO');
+  var box=document.getElementById('vlCode').closest('.box'),warn=document.getElementById('vlWarn'),cur=null;
+  warn.hidden=true;warn.style.display='';
+  function set(vl){if(vl===cur)return;cur=vl;n.setAttribute('aria-pressed',!vl);o.setAttribute('aria-pressed',vl);
+    box.classList.add('swapping');
+    setTimeout(function(){
+      document.getElementById('vlCode').textContent=vl?'5TE':'5HQ';
+      document.getElementById('vlLbl').firstChild.textContent=vl?'Recettes d’activité libérale, au versement libératoire':'Recettes d’activité libérale, régime classique';
+      document.getElementById('vlSub').textContent=vl?'Déjà imposées via l’URSSAF : comptées pour le taux, pas taxées deux fois':'Abattement de 34 % appliqué par l’administration';
+      box.classList.remove('swapping');},150);
+    if(vl){warn.classList.add('entering');warn.hidden=false;requestAnimationFrame(function(){requestAnimationFrame(function(){warn.classList.remove('entering');});});}
+    else{warn.hidden=true;}}
+  n.addEventListener('click',function(){set(false)});o.addEventListener('click',function(){set(true)});
+})();
+</script>
+<script src="/js/theme.js" defer></script>
 </body>
 </html>
