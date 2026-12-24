@@ -1,0 +1,137 @@
+/* Écrans d'Impia en HTML statique. Tout est sous .impia : rien ne fuit dans la page, qui ne change que ces variables.
+   La mise en page suit la largeur du bloc (container query), pas celle de la fenêtre. */
+.impia{
+  --ui-ground:#f4f4f4;   /* derrière le panneau, zones creuses */
+  --ui-surface:#fff;     /* le panneau */
+  --ui-ink:#111;
+  --ui-on-ink:#fff;      /* texte posé sur l'encre */
+  --ui-muted:#5f5f5f;
+  --ui-line:#dedede;
+  --ui-radius:12px;
+  --ui-font:inherit;
+  --ui-size:1rem;        /* corps ; tout le reste en dépend */
+  --ui-pad:clamp(18px,4cqi,36px);
+  container-type:inline-size;font-size:var(--ui-size);line-height:1.5;color:var(--ui-ink);text-align:left;-webkit-font-smoothing:antialiased
+}
+.impia[data-theme=dark]{--ui-ground:#000;--ui-surface:#141414;--ui-ink:#f2f2f2;--ui-on-ink:#111;--ui-muted:#a6a6a6;--ui-line:#333}
+.impia *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+.impia .i-cadre{overflow:hidden;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:var(--ui-radius)}
+.impia small{font-size:inherit}
+.impia .i-nb{white-space:nowrap}
+
+/* Bandeau : le dossier est fictif, à garder visible */
+.impia .i-exemple{display:flex;flex-wrap:wrap;gap:.1em .75em;padding:.7em var(--ui-pad);background:var(--ui-ground);border-bottom:1px solid var(--ui-line);font-size:.875em}
+.impia .i-exemple b{font-weight:600}
+.impia .i-exemple div{color:var(--ui-muted)}
+
+.impia .i-tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5em 1.5em;padding:var(--ui-pad) var(--ui-pad) 0}
+.impia .i-logo{display:block;height:1.5em;aspect-ratio:4414/1773}
+.impia .i-meta{font-size:.875em;color:var(--ui-muted)}
+.impia .i-intro{padding:1.5em var(--ui-pad) var(--ui-pad)}
+.impia .i-intro h2{font-size:clamp(1.5em,1.1em + 1.6cqi,2.125em);font-weight:600;line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+.impia .i-intro p{max-width:42em;margin-top:.75em;text-wrap:pretty}
+.impia .i-intro .i-note,.impia .i-note{color:var(--ui-muted);font-size:.875em}
+.impia strong{font-weight:600}
+
+/* Une partie : titre, puis contenu. Côte à côte dès que le bloc a la place. */
+.impia .i-partie{padding:var(--ui-pad);border-top:1px solid var(--ui-line)}
+.impia :is(h3,.i-h){margin-bottom:.9em;font-size:1.125em;font-weight:600;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+
+/* La case et son montant */
+.impia .i-box{display:grid;grid-template-columns:auto 1fr;border:1.5px solid var(--ui-ink);border-radius:calc(var(--ui-radius)*.6);overflow:hidden}
+.impia .i-box:not(:first-child){margin-top:1.25em}
+.impia .i-code{display:grid;place-items:center;padding:.5em .6em;background:var(--ui-ink);color:var(--ui-on-ink);font-size:1.75em;font-weight:600;line-height:1;letter-spacing:-.02em}
+.impia .i-amt{padding:.85em 1.1em;font-size:1em;font-variant-numeric:tabular-nums}
+.impia .i-type{font-size:2em;font-weight:600;line-height:1;letter-spacing:-.03em}
+.impia .i-type span+span{margin-left:.16em}
+.impia .i-amt small{display:block;margin-top:.5em;font-size:.875em;line-height:1.35}
+.impia .i-amt small+small{margin-top:0;color:var(--ui-muted)}
+.impia .i-lbl{grid-area:2/1/3/-1;padding:.9em 1.1em 1em;border-top:1px solid var(--ui-line);font-weight:600}
+.impia .i-lbl small{display:block;font-size:.875em;font-weight:400;color:var(--ui-muted)}
+.impia .i-lbl small:nth-of-type(2){margin:.35em 0;color:var(--ui-ink)}
+.impia .i-box~.i-note{margin-top:1.1em}
+
+/* À vérifier : mot en gras, encre. Information : gris. */
+.impia .i-flag{display:grid;gap:.1em 1.25em;padding:.85em 0;border-top:1px solid var(--ui-line)}
+.impia :is(h3,.i-h)+.i-flag{padding-top:0;border-top:0}
+.impia .i-flag:last-child{padding-bottom:0}
+.impia .i-flag b{font-weight:600}
+.impia .i-flag.i-info{color:var(--ui-muted)}
+.impia .i-flag.i-info b{font-weight:400}
+
+/* Tableaux */
+.impia table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.impia th,.impia td{padding:.65em 1.25em .65em 0;text-align:left;vertical-align:baseline;border-bottom:1px solid var(--ui-line);overflow-wrap:break-word}
+.impia thead th{padding-top:0;font-size:.875em;font-weight:400;color:var(--ui-muted)}
+.impia tbody th{font-weight:600}
+.impia .i-n{padding-right:0;text-align:right;white-space:nowrap}
+.impia .i-sum :is(td,th){font-weight:600;border-bottom:0}
+.impia .i-docs :is(td,th){font-size:.875em}
+.impia .i-docs td:first-child{font-weight:600}
+.impia .i-docs td small{display:block;color:var(--ui-muted);font-weight:400}
+.impia .i-docs tr:last-child td{border-bottom:0}
+.impia .i-pied{padding:1.1em var(--ui-pad);border-top:1px solid var(--ui-line);font-size:.8125em;color:var(--ui-muted)}
+
+/* Dépôt */
+.impia .i-depot{padding:var(--ui-pad)}
+.impia .i-drop{display:grid;gap:.35em;padding:clamp(1.5em,6cqi,3em) 1.25em;border:1.5px dashed var(--ui-muted);border-radius:calc(var(--ui-radius)*.6);background:var(--ui-ground);text-align:center}
+.impia .i-drop strong{font-size:1.375em;line-height:1.2;letter-spacing:-.015em}
+.impia .i-drop u{text-decoration-thickness:1px;text-underline-offset:.22em}
+.impia .i-drop .i-hint{font-size:.875em;color:var(--ui-muted)}
+.impia .i-files{margin-top:1.25em;list-style:none}
+.impia .i-files li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.1em 1em;align-items:baseline;padding:.8em 0;border-bottom:1px solid var(--ui-line)}
+.impia .i-files li:last-child{border-bottom:0;padding-bottom:0}
+.impia .i-files .i-n{text-align:left;white-space:normal;font-weight:600;overflow-wrap:anywhere}
+.impia .i-files small,.impia .i-files .i-st{font-size:.875em;color:var(--ui-muted);white-space:nowrap}
+.impia .i-files .i-st{color:var(--ui-ink);font-weight:600}
+.impia .i-files .i-st::before{content:'';display:inline-block;width:.32em;height:.62em;margin-right:.5em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.08em) rotate(42deg)}
+.impia .i-files :is(.i-d,.i-v){grid-column:1/-1;font-size:.875em}
+.impia .i-files .i-v{color:var(--ui-muted)}
+
+/* Déclaré contre encaissé */
+.impia .i-comp td b{display:block;font-weight:inherit}
+.impia .i-comp .i-barre{display:block;height:6px;margin-top:.45em;border-radius:3px;overflow:hidden;background:var(--ui-ground)}
+.impia .i-comp .i-barre::before{content:"";display:block;width:var(--v);height:100%;border-radius:3px;background:var(--b,var(--ui-ink))}
+.impia .i-comp .i-decl .i-barre{--b:var(--ui-line-fort)}
+.impia .i-comp table{table-layout:fixed}   /* deux colonnes de barres de même largeur : même échelle */
+.impia .i-comp th:first-child{width:16%}
+.impia .i-comp .i-n{width:20%}
+.impia .i-comp td b,.impia .i-sum td{white-space:nowrap}
+.impia .i-comp .i-ecart :is(th,td){border-bottom-color:transparent;font-weight:600}
+.impia .i-comp .i-preuve td{padding:0 0 1em}
+.impia .i-preuve>td>div{padding:1em 1.1em;border-radius:calc(var(--ui-radius)*.6);background:var(--ui-ground)}
+.impia .i-preuve p+dl{margin-top:.9em}
+.impia .i-preuve dl{display:grid;gap:.15em 1.25em;font-size:.875em}
+.impia .i-preuve dt{color:var(--ui-muted)}
+.impia .i-preuve dd+dt{margin-top:.5em}
+
+@container (min-width:44em){
+  .impia .i-box{grid-template-columns:auto minmax(12em,auto) 1fr}
+  .impia .i-lbl{grid-area:auto;order:3;border-top:0;border-left:1px solid var(--ui-line)}
+  .impia .i-code{padding-inline:.8em}
+  .impia .i-flag{grid-template-columns:6.5em minmax(0,1fr)}
+  .impia .i-preuve dl{grid-template-columns:auto 1fr}
+  .impia .i-preuve dd+dt{margin-top:0}
+}
+@container (min-width:60em){
+  .impia .i-partie{display:grid;grid-template-columns:13em minmax(0,1fr);column-gap:2.5em}
+  .impia .i-partie>*{grid-column:2}
+  .impia .i-partie>:is(h3,.i-h){grid-area:1/1/span 3/2;margin:0}
+}
+@container (max-width:35.99em){
+  .impia .i-tbl:not(.i-comp) :is(table,tbody){display:block}
+  .impia .i-tbl:not(.i-comp) :is(thead,colgroup){display:none}
+  .impia .i-tbl:not(.i-comp) tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.05em 1em;padding:.7em 0;border-bottom:1px solid var(--ui-line)}
+  .impia .i-tbl:not(.i-comp) tr:last-child{border-bottom:0;padding-bottom:0}
+  .impia .i-tbl:not(.i-comp) :is(td,th){padding:0;border:0}
+  .impia .i-tbl td:empty{display:none}
+  .impia .i-tbl:not(.i-comp) td.i-n{order:1;font-weight:600}
+  .impia .i-tbl:not(.i-comp) .i-src,.impia .i-docs td,.impia .i-grp th{grid-column:1/-1;order:2}
+  .impia .i-sum td.i-src{grid-column:1!important;order:0!important}
+  .impia .i-comp th,.impia .i-comp td{padding-right:.6em;font-size:.8125em}
+  .impia .i-comp .i-n{padding-right:0;width:29%}
+  .impia .i-comp th:first-child{width:13%;padding-right:0}
+  .impia .i-comp thead th{white-space:nowrap}
+  .impia .i-comp .i-preuve td{padding-right:0;font-size:1em}
+  .impia .i-long{display:none}
+}

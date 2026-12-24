@@ -1,0 +1,11 @@
+/* Hauteur des lignes entourées, écrite par papiers.py en part de la hauteur du papier : facture, virement, montant déclaré, pour chaque trimestre */
+.scene{--ya:0.8836}
+.scene{--yb:0.7546;--yc:0.6819}
+.scene:has(#t1:checked){--yb:0.5565;--yc:0.5179}
+.scene:has(#t2:checked){--yb:0.6225;--yc:0.5999}
+.scene:has(#t4:checked){--yb:0.8867;--yc:0.7639}
+@media (max-width:29.94em){.scene{--ya:0.7114}
+.scene{--yb:0.6139;--yc:0.6588}
+.scene:has(#t1:checked){--yb:0.1846;--yc:0.2430}
+.scene:has(#t2:checked){--yb:0.3277;--yc:0.4509}
+.scene:has(#t4:checked){--yb:0.9000;--yc:0.8667}}
